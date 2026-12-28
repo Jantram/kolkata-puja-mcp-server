@@ -226,4 +226,4 @@ Those controls are **per process**. They are not shared across multiple workers 
 
 ## License
 
-Add a `LICENSE` file before granting others permission to reuse or redistribute this project. Public visibility on GitHub alone does not grant an open-source license.
+Released under the [MIT License](LICENSE).
