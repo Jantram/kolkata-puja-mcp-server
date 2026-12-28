@@ -1,5 +1,11 @@
 # Kolkata Puja Tourist MCP
 
+Helps AI assistants answer questions about Durga Puja in Kolkata: which pandals to visit, how to get there on foot, by car or by Metro, and where to eat nearby.
+
+Built by [Jantram](https://jantram.github.io/), an AI research lab at IIT Kharagpur, India, with research intern Aman Basu.
+
+**Website:** [jantram.github.io](https://jantram.github.io/)
+
 A Model Context Protocol (MCP) server for exploring Kolkata Durga Puja pandals and planning local visits using the project's 2026 datasets. It exposes tools for pandal discovery, walking/driving routes, date-specific Metro route suggestions, nearby restaurants, and selected traffic/condition context.
 
 
