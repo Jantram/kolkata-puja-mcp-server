@@ -10,220 +10,236 @@
     "storage_state_used": false,
     "previous_approved_data_preserved_on_failure": true,
     "strict_2026_post_filter": false,
-    "freshness_window_days": 1,
+    "freshness_window_days": 6,
     "vision_validation": true,
     "image_rule": "images must belong to the selected recent Facebook post",
     "collection_method": "scrapebadger_facebook_page_posts_plus_post_details"
   },
-  "last_run": "2026-10-15T07:03:52Z",
+  "last_run": "2026-10-24T18:42:26Z",
   "records": [
     {
       "pandal_id": "P001",
       "name": "Tala Prattay",
       "facebook_page": "https://facebook.com/talaprattoy",
       "facebook_verified": true,
-      "latest_update": "Experience the journey of the soul! We are now open.... #talaprattoy2026 #biyojon #durgapuja2026 #kolkata",
-      "latest_announcement": "Experience the journey of the soul! We are now open.... #talaprattoy2026 #biyojon #durgapuja2026 #kolkata",
-      "latest_post_date": "2026-10-14T13:53:10+00:00",
-      "latest_post_url": "https://facebook.com/reel/1847824542767371",
+      "latest_update": "আপনাদের সকলের কাছ থেকে পাওয়া এত ভালোবাসার জন্য আমরা প্রত্যেকের কাছে কৃতজ্ঞ। Thank you for all your love! #talaprattoy #durgapuja2026 #subhobijoya #101years",
+      "latest_announcement": "আপনাদের সকলের কাছ থেকে পাওয়া এত ভালোবাসার জন্য আমরা প্রত্যেকের কাছে কৃতজ্ঞ। Thank you for all your love! #talaprattoy #durgapuja2026 #subhobijoya #101years",
+      "latest_post_date": "2026-10-22T11:46:32+00:00",
+      "latest_post_url": "https://facebook.com/talaprattoy/posts/pfbid02wH5GKQoVGrpZW1frHiGMPYY5ZcEBvCrGnfeiU3zYXyE2GRuD6M331MvTZoCMacyDl",
       "images": [],
-      "pending_images": [
-        {
-          "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-1/559946623_1239394974901016_6724545440198684146_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=105&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=y_3FvlD8CAgQ7kNvwFWbOvO&_nc_oc=AdrbEJl0DegYeiPYkRhBqRywf36Hdf5Vw7emB_fBjOmZ8QFpGBB5S2gD9BuPuzjy4qI&_nc_zt=24&_nc_ht=scontent-iad3-2.xx&_nc_gid=l-lvNe_Jw6QGnUDtQ_jQZw&_nc_ss=79180&oh=00_AQPO6incfz4PUnmmNEUuYj0KgSA_9Zh0PqDPmaBUbroI9A&oe=6AD6111C",
-          "status": "pending",
-          "post_datetime": "2026-10-14T13:53:10+00:00",
-          "post_url": "https://facebook.com/reel/1847824542767371",
-          "reason": "Image too small",
-          "last_checked_at": "2026-10-15T00:51:35Z"
-        }
-      ],
+      "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:27Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:23Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P002",
       "name": "Dumdum Park Bharat Chakra",
       "facebook_page": "https://facebook.com/dumdumparkbharatchakraclub",
       "facebook_verified": true,
-      "latest_update": "#DumDumParkBharatChakra #bongerrathkotha #durgapujo2026",
-      "latest_announcement": "#DumDumParkBharatChakra #bongerrathkotha #durgapujo2026",
-      "latest_post_date": "2026-10-14T15:10:31+00:00",
-      "latest_post_url": "https://facebook.com/reel/1594821861627273",
+      "latest_update": "@followers @top fans Dum Dum Park Bharat Chakra Club",
+      "latest_announcement": "@followers @top fans Dum Dum Park Bharat Chakra Club",
+      "latest_post_date": "2026-10-21T18:07:26+00:00",
+      "latest_post_url": "https://facebook.com/dumdumparkbharatchakraclub/posts/pfbid05aFotoxpXu5cRgtFf7Dvs8LcG5Xzs5L5mRaseR4JseE3ULbbAw1kkKj6tYYsDj7fl",
       "images": [],
-      "pending_images": [
-        {
-          "url": "https://scontent.fhyw1-1.fna.fbcdn.net/v/t1.6435-1/51128867_1005677146296923_7544632692814381056_n.jpg?stp=c15.15.770.770a_cp0_dst-jpg_s50x50_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=z6ypmTNiju8Q7kNvwECD_cS&_nc_oc=AdqP15-y37QklDyK-hwAZgdLo5p5QMcqDvHZuMddzbMltzX23VUXiR8y1xeQgYFJXLU&_nc_zt=24&_nc_ht=scontent.fhyw1-1.fna&_nc_gid=vrc0g37K0c2PhuGJyM0LSA&_nc_ss=79180&oh=00_AQMA6RlxfsQcjciOWY4pl2S94hJV6raD_MW7o5zlVKuJnw&oe=6AF78FA1",
-          "status": "pending",
-          "post_datetime": "2026-10-14T15:10:31+00:00",
-          "post_url": "https://facebook.com/reel/1594821861627273",
-          "reason": "Image too small",
-          "last_checked_at": "2026-10-15T00:51:51Z"
-        }
-      ],
+      "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:27Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:23Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P003",
       "name": "Dumdum Park Tarun Dal",
       "facebook_page": "https://facebook.com/dumdumparktarunsanghaofficial",
       "facebook_verified": true,
-      "latest_update": "চতুর্থীর রাত বাড়তেই দমদম পার্ক তরুণ সংঘে উপচে পড়া ভিড়, সবাই মুগ্ধ ইতিহাসের পাতায় মোড়া মণ্ডপে! . . . #DurgaPuja . . . [ dum dum park tarun sangha, benia kotha, durga puja 2026 ]",
-      "latest_announcement": "চতুর্থীর রাত বাড়তেই দমদম পার্ক তরুণ সংঘে উপচে পড়া ভিড়, সবাই মুগ্ধ ইতিহাসের পাতায় মোড়া মণ্ডপে! . . . #DurgaPuja . . . [ dum dum park tarun sangha, benia kotha, durga puja 2026 ]",
-      "latest_post_date": "2026-10-14T20:28:12+00:00",
-      "latest_post_url": "https://facebook.com/reel/2137233867216829",
-      "images": [],
-      "pending_images": [
+      "latest_update": "Sangbad Pratidin ‘পুজো পারফেক্ট’ শারদ সম্মানে 'সেরা পুজো' স্বীকৃতি পেয়ে আমরা গর্বিত ও আপ্লুত। দমদম পার্ক তরুণ সংঘের এই প্রাপ্তিকে বিশেষ করে তোলার জন্য সংবাদ প্রতিদিনকে জানাই আন্তরিক ধন্যবাদ ও কৃতজ্ঞতা 🙏",
+      "latest_announcement": "Sangbad Pratidin ‘পুজো পারফেক্ট’ শারদ সম্মানে 'সেরা পুজো' স্বীকৃতি পেয়ে আমরা গর্বিত ও আপ্লুত। দমদম পার্ক তরুণ সংঘের এই প্রাপ্তিকে বিশেষ করে তোলার জন্য সংবাদ প্রতিদিনকে জানাই আন্তরিক ধন্যবাদ ও কৃতজ্ঞতা 🙏",
+      "latest_post_date": "2026-10-23T13:16:05+00:00",
+      "latest_post_url": "https://facebook.com/dumdumparktarunsanghaofficial/posts/pfbid024LwYtUrviW7v4kkRB3qiPyKriXzAViJPpVeosQUnqoTHZTBBkdnWZj1qqvT38L37l",
+      "images": [
         {
-          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-1/345905158_1473911890084253_3552565645781296680_n.jpg?stp=c91.0.1707.1707a_cp0_dst-jpg_s50x50_tt6&_nc_cat=105&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=ds7OLQ_Q1XkQ7kNvwG0kFo8&_nc_oc=Adrw7XAEZVUXcsEKNwZnCg9rxTNFSYO5YvqqauDQtykUi_CecKrknNBfyc5vod4rgpc&_nc_zt=24&_nc_ht=scontent-ord5-2.xx&_nc_gid=awy40LeYscBPtliZj2jC-g&_nc_ss=79180&oh=00_AQNpVilvNyvjuIXZycl8IlSpYW-bNymZqm1of3_RapoQTg&oe=6AD5BB0D",
-          "status": "pending",
-          "post_datetime": "2026-10-14T20:28:12+00:00",
-          "post_url": "https://facebook.com/reel/2137233867216829",
-          "reason": "Image too small",
-          "last_checked_at": "2026-10-14T20:28:24Z"
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/857866547_1508423007981471_8310942278855875072_n.jpg?stp=dst-jpg_tt6&cstp=mx1045x1307&ctp=s640x640&_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=O5ymslWbwo0Q7kNvwFHH_jK&_nc_oc=AdprrU8RfopAGPccSIDAFlW-dpgXNQHy1fXmf-NzhFq0u4kQ6OCvplVFjvrcp_s3iIk&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=B2l2Kju2tH2ZQaSRiCug4w&_nc_ss=79289&oh=00_AQNiC7Bjsk4xfYlaLqqDeG28osRMqobleyNV3quw3pibGA&oe=6AE1601B",
+          "local_file": "data/dynamic/facebook_images_2026/P003_11f8274f2e069fec.jpg",
+          "sha256": "11f8274f2e069fec43ab42fd99c3aa6b1c1c1a860820320e5471a920eaf581e5",
+          "source": "scrapebadger",
+          "post_datetime": "2026-10-23T13:16:05+00:00",
+          "post_url": "https://facebook.com/dumdumparktarunsanghaofficial/posts/pfbid024LwYtUrviW7v4kkRB3qiPyKriXzAViJPpVeosQUnqoTHZTBBkdnWZj1qqvT38L37l",
+          "validated_by": "cached_vision",
+          "confidence": 0.95,
+          "reason": "The image is a promotional flyer that prominently features multiple photographs of Durga idols, mandaps, and pandal architecture, including specific references to the Dumdum Park Tarun Sangha venue.",
+          "approved_at": "2026-10-23T16:36:36Z"
+        },
+        {
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/857866547_1508423007981471_8310942278855875072_n.jpg?stp=dst-jpg_tt6&cstp=mx1045x1307&ctp=s640x640&_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=O5ymslWbwo0Q7kNvwFHH_jK&_nc_oc=AdprrU8RfopAGPccSIDAFlW-dpgXNQHy1fXmf-NzhFq0u4kQ6OCvplVFjvrcp_s3iIk&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=B2l2Kju2tH2ZQaSRiCug4w&_nc_ss=79289&oh=00_AQNiC7Bjsk4xfYlaLqqDeG28osRMqobleyNV3quw3pibGA&oe=6AE1601B",
+          "local_file": "data/dynamic/facebook_images_2026/P003_11f8274f2e069fec.jpg",
+          "sha256": "11f8274f2e069fec43ab42fd99c3aa6b1c1c1a860820320e5471a920eaf581e5",
+          "source": "scrapebadger",
+          "post_datetime": "2026-10-23T13:16:05+00:00",
+          "post_url": "https://facebook.com/dumdumparktarunsanghaofficial/posts/pfbid024LwYtUrviW7v4kkRB3qiPyKriXzAViJPpVeosQUnqoTHZTBBkdnWZj1qqvT38L37l",
+          "validated_by": "qwen/qwen3.8-27b",
+          "confidence": 0.95,
+          "reason": "The image is a promotional flyer that prominently features multiple photographs of Durga idols, mandaps, and pandal architecture, including specific references to the Dumdum Park Tarun Sangha venue.",
+          "approved_at": "2026-10-23T17:00:26Z"
         }
       ],
+      "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:27Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:23Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P004",
       "name": "Nalin Sarkar Street",
       "facebook_page": "https://facebook.com/NalinSarkarStreetSarbojoninDurgotsab",
       "facebook_verified": true,
-      "latest_update": "Nalin Sarkar Street Sarbojanin",
-      "latest_announcement": "Nalin Sarkar Street Sarbojanin",
-      "latest_post_date": "2026-10-14T18:40:02+00:00",
-      "latest_post_url": "https://facebook.com/NalinSarkarStreetSarbojoninDurgotsab/videos/2115238685749608",
+      "latest_update": "@topfans Nalin Sarkar Street Sarbojanin Nalin Sarkar Street Sarbojonin Durgotsab #follower #highlights #fypシ #fypシ゚viralシ",
+      "latest_announcement": "@topfans Nalin Sarkar Street Sarbojanin Nalin Sarkar Street Sarbojonin Durgotsab #follower #highlights #fypシ #fypシ゚viralシ",
+      "latest_post_date": "2026-10-23T16:54:22+00:00",
+      "latest_post_url": "https://facebook.com/NalinSarkarStreetSarbojoninDurgotsab/videos/1126931823112373",
       "images": [],
       "pending_images": [
         {
-          "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/309391304_473348424835507_2440024913095063715_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=102&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=ZcGRL_QaDIAQ7kNvwFOg54E&_nc_oc=AdoZ_5hREG6zvqKdpXwL56IinQGTj3s9kk4eoz2BDE9ZQsSpwoWOOeNSeP2VJpvYvm4&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=96TGErc_3NO10KBqahvS2g&_nc_ss=79180&oh=00_AQORl_mCKPnINIsmkzELVR6rz-WhkRnJZuG29AyOJy6_Qw&oe=6AD5CB96",
+          "url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-1/309391304_473348424835507_2440024913095063715_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=102&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=lAihMwaxKDIQ7kNvwG7Z93u&_nc_oc=AdrGqXMxRHT2zOBhHvV7mmYua_928mvkTvIDGEAb8o8XQ0IQGr47EZWLlS55wlEQmH0&_nc_zt=24&_nc_ht=scontent-lga3-3.xx&_nc_gid=LLfWIgYNyVZlpKMDKenGag&_nc_ss=79180&oh=00_AQM7WHFpbdeW_EelHxdUiJ2sM46Zgrpd-MUnrZMy6Lb2Yg&oe=6AE170D6",
           "status": "pending",
-          "post_datetime": "2026-10-14T18:40:02+00:00",
-          "post_url": "https://facebook.com/NalinSarkarStreetSarbojoninDurgotsab/videos/2115238685749608",
+          "post_datetime": "2026-10-23T16:54:22+00:00",
+          "post_url": "https://facebook.com/NalinSarkarStreetSarbojoninDurgotsab/videos/1126931823112373",
           "reason": "Image too small",
-          "last_checked_at": "2026-10-14T20:29:09Z"
+          "last_checked_at": "2026-10-23T17:00:35Z"
         }
       ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:27Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:23Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P005",
       "name": "Kashi Bose Lane",
       "facebook_page": "https://facebook.com/kashiboselanedurgapujasamity",
       "facebook_verified": true,
-      "latest_update": "A moment of pride and honour for Kashi Bose Lane Durga Puja as the Hon’ble Chief Minister of West Bengal inaugurated our Puja this year. We are deeply honoured by his presence and grateful for this special moment in our Durga Puja celebrations. #kashiboselane #durgapuja2026 #aadim #maadurga",
-      "latest_announcement": "A moment of pride and honour for Kashi Bose Lane Durga Puja as the Hon’ble Chief Minister of West Bengal inaugurated our Puja this year. We are deeply honoured by his presence and grateful for this special moment in our Durga Puja celebrations. #kashiboselane #durgapuja2026 #aadim #maadurga",
-      "latest_post_date": "2026-10-14T16:54:11+00:00",
-      "latest_post_url": "https://facebook.com/reel/2069759640334842",
+      "latest_update": "#kashiboselane #durgapuja #aadim #durgapuja2026",
+      "latest_announcement": "#kashiboselane #durgapuja #aadim #durgapuja2026",
+      "latest_post_date": "2026-10-22T13:23:14+00:00",
+      "latest_post_url": "https://facebook.com/reel/1083749017623094",
       "images": [],
       "pending_images": [
         {
-          "url": "https://scontent.fhnl3-2.fna.fbcdn.net/v/t39.30808-1/835677697_1529375992557608_3451974306918448479_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=zDWDIsYCp0IQ7kNvwE6dJDN&_nc_oc=AdpUFOIR8Eq8MCllfWEGSEr4fJUxHwBpO7vti3Zv7AUccuC1CdK8Vqz_ThYTauAFdZ0&_nc_zt=24&_nc_ht=scontent.fhnl3-2.fna&_nc_gid=hY2UDPp4te8uxFjwmO-rnA&_nc_ss=79180&oh=00_AQOVYu8kcxmC7B-VXBpOSzvIChx5LKNWbbs7vaWWMLFc5g&oe=6AD5A104",
+          "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/835677697_1529375992557608_3451974306918448479_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=106&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=jTidCWNvm6EQ7kNvwFIifjD&_nc_oc=AdpXxQ-VA9AqRIUDPd2ZvfSITOxnHvQY2mOj_rqkweZzR8OoookeYdIp41zR0ZM2Cvg&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=xxako2oexvLBdkueHcLagw&_nc_ss=79180&oh=00_AQPUVShHdVIm-bE1oUI9VhOIT0WY4Xrx5OEikPIjK99WaQ&oe=6AE17E84",
           "status": "pending",
-          "post_datetime": "2026-10-14T16:54:11+00:00",
-          "post_url": "https://facebook.com/reel/2069759640334842",
+          "post_datetime": "2026-10-22T13:23:14+00:00",
+          "post_url": "https://facebook.com/reel/1083749017623094",
           "reason": "Image too small",
-          "last_checked_at": "2026-10-14T20:29:25Z"
+          "last_checked_at": "2026-10-23T17:00:44Z"
         }
       ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:28Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:23Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P014",
       "name": "Telengabagan",
       "facebook_page": "https://facebook.com/telengabagansarbojonin",
       "facebook_verified": true,
-      "latest_update": "CraftSocially",
-      "latest_announcement": "CraftSocially",
-      "latest_post_date": "2026-10-14T08:12:32+00:00",
-      "latest_post_url": "https://facebook.com/telengabagansarbojonin/posts/pfbid02QA3ZY8WLwfcPNSVhcSDq8rtCHHtKPwVA7Xe7Xxx8csBpGGeE22f2A1vumLZ4gWMAl",
+      "latest_update": "এই পথ দিয়েও পরের বছর আবার এসো মা 🙏🏻❤️",
+      "latest_announcement": "এই পথ দিয়েও পরের বছর আবার এসো মা 🙏🏻❤️",
+      "latest_post_date": "2026-10-23T11:34:23+00:00",
+      "latest_post_url": "https://facebook.com/reel/2053538152010955",
       "images": [],
-      "pending_images": [],
+      "pending_images": [
+        {
+          "url": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.30808-1/308462239_461629479344293_7478456269893311068_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=102&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=BlidHPwR7VwQ7kNvwH6Xn5n&_nc_oc=AdpaFeiliB9yh36e0rSbXZyOTAy6UcFq-2UnngwQ81GKleu6aiLT_LlM1_lifXWuh7E&_nc_zt=24&_nc_ht=scontent-atl3-2.xx&_nc_gid=RDw7OQ6M-Cfq8g7FxrIYyg&_nc_ss=79180&oh=00_AQM4ol61e8VvhItVvIfUOp7nIHVs_akUqZy0tc3e3k4AYw&oe=6AE16535",
+          "status": "pending",
+          "post_datetime": "2026-10-23T11:34:23+00:00",
+          "post_url": "https://facebook.com/reel/2053538152010955",
+          "reason": "Image too small",
+          "last_checked_at": "2026-10-23T17:01:29Z"
+        }
+      ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:28Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:23Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P016",
       "name": "Baghbazar Sarbojanin",
       "facebook_page": "https://facebook.com/BaghbazarSarbojaninDurgotsavExhibition",
       "facebook_verified": true,
-      "latest_update": null,
-      "latest_announcement": null,
-      "latest_post_date": null,
-      "latest_post_url": null,
+      "latest_update": "https://www.facebook.com/share/p/1Eofoay8V9/",
+      "latest_announcement": "https://www.facebook.com/share/p/1Eofoay8V9/",
+      "latest_post_date": "2026-10-20T14:22:49+00:00",
+      "latest_post_url": "https://facebook.com/BaghbazarSarbojaninDurgotsavExhibition/posts/pfbid02w5wBGjpUacGKESm4deBpuVBdmU1yp2f8Khj7d86ZL7YuyuLy8SCLUR9J9UokHYeol",
       "images": [],
-      "pending_images": [],
+      "pending_images": [
+        {
+          "url": "https://scontent.fagc1-1.fna.fbcdn.net/v/t39.30808-1/308015796_456043363224052_2198845259161749740_n.jpg?stp=c128.0.768.768a_cp0_dst-jpg_s50x50_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=EsgxDS7LmtwQ7kNvwHPQIPe&_nc_oc=AdqU5gyUCCx7ZOjLnhhY2E8jd3s5BtMquLf38972TfDAJE4BbMtUHrxP4n_uePOVwyCodD-z_DEyBztIUDHo0UFE&_nc_zt=24&_nc_ht=scontent.fagc1-1.fna&_nc_gid=2zEfZU_2tTHkYLzBxTpjXg&_nc_ss=79180&oh=00_AQMNbts3kWC5lzKMrXr4wEPIz4ZZ8k3Cpocl0zhUspLs5w&oe=6AE1719F",
+          "status": "pending",
+          "post_datetime": "2026-10-20T14:22:49+00:00",
+          "post_url": "https://facebook.com/BaghbazarSarbojaninDurgotsavExhibition/posts/pfbid02w5wBGjpUacGKESm4deBpuVBdmU1yp2f8Khj7d86ZL7YuyuLy8SCLUR9J9UokHYeol",
+          "reason": "Image too small",
+          "last_checked_at": "2026-10-23T17:01:43Z"
+        }
+      ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:28Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:24Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P019",
       "name": "Hatibagan Sarbojonin",
       "facebook_page": "https://facebook.com/HatibaganSarbojaninDurgotsav",
       "facebook_verified": true,
-      "latest_update": "‘ছন্দছাড়া ছন্নছাড়া’। এই প্রকৃতি বা সমগ্র বিশ্বপ্রবাহের প্রাণ বা মূল চালিকাশক্তি হলো 'ছন্দ'। আমরা ছন্দ বলতে বুঝি রচনার মাত্রা বা তাল। সঙ্গীতে, কাব্যে বা শিল্পকলায় ছন্দ যেমন অপরিহার্য, তেমনি বিশ্বপ্রকৃতির সমস্ত কিছু গঠনের অন্তর্নিহিত নান্দনিক শক্তি হলো ছন্দ। ছন্দ ভেঙে গেলে সৌন্দর্য বিনষ্ট হয়, নষ্ট হয় গঠনের সংহতি; তখন তা হয়ে ওঠে ছন্নছাড়া।কোনো মূর্তি বা শিল্পকর্মের গঠনের মধ্যে যদি ছন্দের অভাব ঘটে, তখন সেটি তার মাধুর্য ও নান্দনিকতা হারিয়ে ফেলে। আমাদের দেশের শিল্পকলার শ্রেষ্ঠ এক দৃষ্টান্ত নটরাজ মূর্তি। অসামান্য তার গঠনশৈলী ও ছন্দময় । এর গতিভঙ্গির একটু যদি এদিক-ওদিক হয় তাহলে এর সমস্ত সৌন্দর্য হয় বিনষ্ট ছন্দছাড়া। এই পৃথিবীর অনেক শহর গড়ে উঠেছে নির্দিষ্ট কিছু বৈশিষ্ট্য নিয়ে। এক নির্দিষ্ট ছন্দে বিন্যস্ত হয়েছে তা। আমাদের এই কোলকাতার ব্রিটিশ ঔপনিবেশিক শহরটিও গড়ে উঠেছিল একটি হন্দে। তার একটা নিজস্ব রূপ ছিল সেটা হারিয়েছে। ইতিহাসের অনিবার্য গতিপ্রবাহে এই শহর ও এর জনসংখ্যা অনেক বেড়েছে। পুরনো ঐতিহ্যশালী নান্দনিক বাড়িগুলো ক্ষয়প্রাপ্ত হয়েছে বা তা ভেঙে অপরিকল্পিতভাবে গড়ে উঠেছে বড় বড় বহুতল বিশিষ্ট অট্টালিকা। সেইসব বহুতল অট্টালিকার আশেপাশে ছড়িয়ে ছিটিয়ে রয়েছে অনেক জীর্ণদীর্ণ ভাঙাচোরা বসতি। যা দেখতে লাগে ছন্নছাড়া ছন্দহীন। ছন্দহীনতায় যে ছন্নছাড়া পরিস্থিতি আজকের পরিবেশ, নাগরিক সভ্যতায় একেই আমরা তুলে ধরতে চেয়েছি আমাদের মণ্ডপসজ্জার আঙ্গিকে, যাতে মানুষ সচেতন হতে পারে, অনুপ্রাণিত হতে পারে পরিবেশে ছন্দ ও সৌন্দর্য ফিরিয়ে য় আনতে। রবীন রায় Hatibagan Sarbojanin Durgotsav #hatibagansarbojanin #DurgaPuja2026 #92years #durgapuja",
-      "latest_announcement": "‘ছন্দছাড়া ছন্নছাড়া’। এই প্রকৃতি বা সমগ্র বিশ্বপ্রবাহের প্রাণ বা মূল চালিকাশক্তি হলো 'ছন্দ'। আমরা ছন্দ বলতে বুঝি রচনার মাত্রা বা তাল। সঙ্গীতে, কাব্যে বা শিল্পকলায় ছন্দ যেমন অপরিহার্য, তেমনি বিশ্বপ্রকৃতির সমস্ত কিছু গঠনের অন্তর্নিহিত নান্দনিক শক্তি হলো ছন্দ। ছন্দ ভেঙে গেলে সৌন্দর্য বিনষ্ট হয়, নষ্ট হয় গঠনের সংহতি; তখন তা হয়ে ওঠে ছন্নছাড়া।কোনো মূর্তি বা শিল্পকর্মের গঠনের মধ্যে যদি ছন্দের অভাব ঘটে, তখন সেটি তার মাধুর্য ও নান্দনিকতা হারিয়ে ফেলে। আমাদের দেশের শিল্পকলার শ্রেষ্ঠ এক দৃষ্টান্ত নটরাজ মূর্তি। অসামান্য তার গঠনশৈলী ও ছন্দময় । এর গতিভঙ্গির একটু যদি এদিক-ওদিক হয় তাহলে এর সমস্ত সৌন্দর্য হয় বিনষ্ট ছন্দছাড়া। এই পৃথিবীর অনেক শহর গড়ে উঠেছে নির্দিষ্ট কিছু বৈশিষ্ট্য নিয়ে। এক নির্দিষ্ট ছন্দে বিন্যস্ত হয়েছে তা। আমাদের এই কোলকাতার ব্রিটিশ ঔপনিবেশিক শহরটিও গড়ে উঠেছিল একটি হন্দে। তার একটা নিজস্ব রূপ ছিল সেটা হারিয়েছে। ইতিহাসের অনিবার্য গতিপ্রবাহে এই শহর ও এর জনসংখ্যা অনেক বেড়েছে। পুরনো ঐতিহ্যশালী নান্দনিক বাড়িগুলো ক্ষয়প্রাপ্ত হয়েছে বা তা ভেঙে অপরিকল্পিতভাবে গড়ে উঠেছে বড় বড় বহুতল বিশিষ্ট অট্টালিকা। সেইসব বহুতল অট্টালিকার আশেপাশে ছড়িয়ে ছিটিয়ে রয়েছে অনেক জীর্ণদীর্ণ ভাঙাচোরা বসতি। যা দেখতে লাগে ছন্নছাড়া ছন্দহীন। ছন্দহীনতায় যে ছন্নছাড়া পরিস্থিতি আজকের পরিবেশ, নাগরিক সভ্যতায় একেই আমরা তুলে ধরতে চেয়েছি আমাদের মণ্ডপসজ্জার আঙ্গিকে, যাতে মানুষ সচেতন হতে পারে, অনুপ্রাণিত হতে পারে পরিবেশে ছন্দ ও সৌন্দর্য ফিরিয়ে য় আনতে। রবীন রায় Hatibagan Sarbojanin Durgotsav #hatibagansarbojanin #DurgaPuja2026 #92years #durgapuja",
-      "latest_post_date": "2026-10-14T11:25:06+00:00",
-      "latest_post_url": "https://facebook.com/reel/1689212085958493",
+      "latest_update": null,
+      "latest_announcement": null,
+      "latest_post_date": "2026-10-23T14:38:15+00:00",
+      "latest_post_url": "https://facebook.com/HatibaganSarbojaninDurgotsav/videos/992954543848687",
       "images": [],
       "pending_images": [
         {
-          "url": "https://scontent.fmem1-1.fna.fbcdn.net/v/t39.30808-1/846377922_1762182595907719_4468825565474054128_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=XP0qMDDk6H8Q7kNvwGwjrbC&_nc_oc=AdqMgRQnxWXZX99f4UD3j9MrTgTygQvvfmoPCL6xvPc1DezX0v9w53MgWap8XKf4aNQ&_nc_zt=24&_nc_ht=scontent.fmem1-1.fna&_nc_gid=gf9iEGz0zwPkt3OPtNYa9w&_nc_ss=79180&oh=00_AQO5kgt_mZa8CMf3SbbPmMJTbKvzatfR1weRyuu1XfgMHA&oe=6AD5BB5E",
+          "url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-1/846377922_1762182595907719_4468825565474054128_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=100&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=kI0aQfesM-8Q7kNvwE5fGyJ&_nc_oc=AdqYnlGRH6y1rVAnPt8OMLCcHounebLwfdwSztNvmOzRuEycXsTCVa1bTcyfvD9ozKM&_nc_zt=24&_nc_ht=scontent-atl3-1.xx&_nc_gid=2cl_5ixkcXGrYNaa79zrIw&_nc_ss=79180&oh=00_AQMYgslasSCY9g2LREHQSXgM_coyEx9iS87xhiSgktpjSQ&oe=6AE1609E",
           "status": "pending",
-          "post_datetime": "2026-10-14T11:25:06+00:00",
-          "post_url": "https://facebook.com/reel/1689212085958493",
+          "post_datetime": "2026-10-23T14:38:15+00:00",
+          "post_url": "https://facebook.com/HatibaganSarbojaninDurgotsav/videos/992954543848687",
           "reason": "Image too small",
-          "last_checked_at": "2026-10-14T20:30:26Z"
+          "last_checked_at": "2026-10-23T17:01:58Z"
         }
       ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:28Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:24Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P021",
       "name": "Sovabazar Rajbari",
       "facebook_page": "https://facebook.com/sovabazar.rajbari.official",
       "facebook_verified": true,
-      "latest_update": null,
-      "latest_announcement": null,
-      "latest_post_date": null,
-      "latest_post_url": null,
+      "latest_update": "ফিরে দেখা নবমী। সিধে পূজো 🙏",
+      "latest_announcement": "ফিরে দেখা নবমী। সিধে পূজো 🙏",
+      "latest_post_date": "2026-10-22T09:39:22+00:00",
+      "latest_post_url": "https://facebook.com/sovabazar.rajbari.official/posts/pfbid0TRkNiyR9C2YJ3FHbWHqQssaQsuwGF75dB86acBL5zWGDoTvNwP2EAwF75v7SQKUul",
       "images": [],
       "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:28Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:24Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P024",
       "name": "Kumartuli Park",
       "facebook_page": "https://facebook.com/p/Kumartuli-Park-Sarbojanin-Durgaotsab-Committee-100069907448030",
       "facebook_verified": true,
-      "latest_update": "শুভ চতুর্থীর সন্ধ্যা! আজকের প্যান্ডেল উদ্বোধনের দৃশ্যটি সত্যিই খুব মনোরম ও হৃদয়ছোঁয়া ছিল। আমাদের এই বিশেষ অনুষ্ঠানে উপস্থিত ছিলেন আমাদের সভাপতি #শ্রী_অজয়_ঘোষ, আইইএম সল্টলেক (IEM SALTLAKE ) এর উপাচার্য এবং এয়ারপোর্ট অথরিটির কমিশনার শ্রীমতী #আরতি_সাক্সেনা, আই.আর.এস। তবে আমাদের সবচেয়ে মূল্যবান অতিথি হলেন আপনারা—যাদের জন্য আমাদের এই সৃষ্টি এবং যারা আমাদের এই উদযাপনে প্রাণ এনে দেন। সকলকে জানাই শুভ পুজো!",
-      "latest_announcement": "শুভ চতুর্থীর সন্ধ্যা! আজকের প্যান্ডেল উদ্বোধনের দৃশ্যটি সত্যিই খুব মনোরম ও হৃদয়ছোঁয়া ছিল। আমাদের এই বিশেষ অনুষ্ঠানে উপস্থিত ছিলেন আমাদের সভাপতি #শ্রী_অজয়_ঘোষ, আইইএম সল্টলেক (IEM SALTLAKE ) এর উপাচার্য এবং এয়ারপোর্ট অথরিটির কমিশনার শ্রীমতী #আরতি_সাক্সেনা, আই.আর.এস। তবে আমাদের সবচেয়ে মূল্যবান অতিথি হলেন আপনারা—যাদের জন্য আমাদের এই সৃষ্টি এবং যারা আমাদের এই উদযাপনে প্রাণ এনে দেন। সকলকে জানাই শুভ পুজো!",
-      "latest_post_date": "2026-10-14T17:49:55+00:00",
-      "latest_post_url": "https://facebook.com/permalink.php?story_fbid=pfbid031TjXgv9W2ta5aDF6PJwoEPByUMyBnarYNCRZwXy5DVbEzsGRwWprJSvDYzufx6rbl&id=100069907448030",
+      "latest_update": "We may have our shortcomings, and our efforts may not always be perfect. 🙏 But isn't keeping our surroundings clean a basic responsibility we all share? We worship Maa Ganga with immense devotion, yet seeing her waters filled with chips packets, plastic bottles, and other waste is truly disheartening. 🌊 Respect for Maa Ganga should not end with our prayers; it should reflect in our actions. Let us not focus only on the mistakes of others. A little awareness, civic sense, and responsibility from each of us can make a big difference. Maa Ganga belongs to us all. Keeping her clean is not just a committee's responsibility—it is everyone's duty. 🙏 #KumartuliPark #MaaGanga #SaveGanga #CleanGanga #CivicSense #kolkata",
+      "latest_announcement": "We may have our shortcomings, and our efforts may not always be perfect. 🙏 But isn't keeping our surroundings clean a basic responsibility we all share? We worship Maa Ganga with immense devotion, yet seeing her waters filled with chips packets, plastic bottles, and other waste is truly disheartening. 🌊 Respect for Maa Ganga should not end with our prayers; it should reflect in our actions. Let us not focus only on the mistakes of others. A little awareness, civic sense, and responsibility from each of us can make a big difference. Maa Ganga belongs to us all. Keeping her clean is not just a committee's responsibility—it is everyone's duty. 🙏 #KumartuliPark #MaaGanga #SaveGanga #CleanGanga #CivicSense #kolkata",
+      "latest_post_date": "2026-10-22T18:16:57+00:00",
+      "latest_post_url": "https://facebook.com/reel/1503628914958160",
       "images": [
         {
           "url": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.30808-6/846395541_1404423161897919_3837817791240105680_n.jpg?stp=dst-jpg_tt6&cstp=mx1320x1284&ctp=s590x590&_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=OMoxq4eoWrUQ7kNvwE6BUGw&_nc_oc=AdrNf2E-i_PekGQHbGwnfISJBNqwQjEo1gRtG56_Z_eBZY3TRzoG_Da4_Z6Kf6msgoE&_nc_zt=23&_nc_ht=scontent-hou1-1.xx&_nc_gid=Kw-nb3O0SwSDGJCZDszcYw&_nc_ss=79289&oh=00_AQMvJbdawPi4gOASVsyeBvThVyyRX4La5AnR1X_qWnToAg&oe=6AD59E25",
@@ -236,18 +252,6 @@
           "confidence": 0.85,
           "reason": "The image shows a ceremonial event (likely a lamp lighting or inauguration) taking place inside a Durga Puja pandal. The background clearly features the interior architecture of the venue, including a large arched structure, ceiling beams, and specific lighting (orange and blue hues) typical of a pandal setting. Although the focus is on the people, the setting is a legitimate part of the pandal.",
           "approved_at": "2026-10-14T18:53:57Z"
-        },
-        {
-          "url": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.30808-6/846395541_1404423161897919_3837817791240105680_n.jpg?stp=dst-jpg_tt6&cstp=mx1320x1284&ctp=s590x590&_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=OMoxq4eoWrUQ7kNvwE6BUGw&_nc_oc=AdrNf2E-i_PekGQHbGwnfISJBNqwQjEo1gRtG56_Z_eBZY3TRzoG_Da4_Z6Kf6msgoE&_nc_zt=23&_nc_ht=scontent-hou1-1.xx&_nc_gid=Kw-nb3O0SwSDGJCZDszcYw&_nc_ss=79289&oh=00_AQMvJbdawPi4gOASVsyeBvThVyyRX4La5AnR1X_qWnToAg&oe=6AD59E25",
-          "local_file": "data/dynamic/facebook_images_2026/P024_1960a98d55dee47b.jpg",
-          "sha256": "1960a98d55dee47b5203c632a595bfcf1ac6a3d9d4466deb6e79f03944f9644e",
-          "source": "scrapebadger",
-          "post_datetime": "2026-10-14T17:49:55+00:00",
-          "post_url": "https://facebook.com/permalink.php?story_fbid=pfbid031TjXgv9W2ta5aDF6PJwoEPByUMyBnarYNCRZwXy5DVbEzsGRwWprJSvDYzufx6rbl&id=100069907448030",
-          "validated_by": "qwen/qwen3.8-27b",
-          "confidence": 0.85,
-          "reason": "The image shows a ceremonial event (likely a lamp lighting or inauguration) taking place inside a Durga Puja pandal. The background clearly features the interior architecture of the venue, including a large arched structure, ceiling beams, and specific lighting (orange and blue hues) typical of a pandal setting. Although the focus is on the people, the setting is a legitimate part of the pandal.",
-          "approved_at": "2026-10-14T20:31:21Z"
         },
         {
           "url": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.30808-6/847978974_1404423791897856_5619895019215883011_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1536&ctp=s590x590&_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_ohc=OYwHxhQ5hB8Q7kNvwHwJOsO&_nc_oc=AdrziP04fCopV-X7DQdai42lkt8WtE0aLTUx4yyz2zfi5s7wNumdkpZQj3QfryopnrI&_nc_zt=23&_nc_ht=scontent-hou1-1.xx&_nc_gid=Kw-nb3O0SwSDGJCZDszcYw&_nc_ss=79289&oh=00_AQN5hB45UJz3d1MhJ0tth0IMIiRuSDcpcVDGSz0rH506VA&oe=6AD5D205",
@@ -274,52 +278,77 @@
           "approved_at": "2026-10-14T20:32:03Z"
         }
       ],
-      "pending_images": [],
+      "pending_images": [
+        {
+          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/799172796_1371693901837512_679703619753385565_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=101&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=nI0QlHeTQ8kQ7kNvwFoE5q7&_nc_oc=Adrs3aTRGpjskHV9QpaJ8r9BVwi_3Y9wzdmTz9Zoq5dhAZgU3tFSPrHzv3RJEssqE1k&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=-H92VRKvbrBJ_0OZgkjwTQ&_nc_ss=79180&oh=00_AQPTBlS_vun-P1AwTl95_U_FrWmXjz5lmH2YBxJ5rnhV5Q&oe=6AE1707B",
+          "status": "pending",
+          "post_datetime": "2026-10-22T18:16:57+00:00",
+          "post_url": "https://facebook.com/reel/1503628914958160",
+          "reason": "Image too small",
+          "last_checked_at": "2026-10-23T17:02:54Z"
+        }
+      ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:28Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:24Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P029",
       "name": "Chaltabagan Lohapatty",
       "facebook_page": "https://facebook.com/chaltabagan",
       "facebook_verified": true,
-      "latest_update": null,
-      "latest_announcement": null,
-      "latest_post_date": "2026-10-14T14:21:19+00:00",
-      "latest_post_url": "https://facebook.com/chaltabagan/videos/1602871284969565",
-      "images": [],
-      "pending_images": [
+      "latest_update": "Every light dims, every celebration ends, but the memories of Maa stay with us forever. ❤️✨ Pandal closes tomorrow, 23rd October, at 6:00 AM. Thank you for being a part of our journey and making this Durga Puja truly unforgettable. Until next year, Maa! ❤️ — Maniktala Chaltabagan Lohapatty Durga Puja #ChaltabaganPujo #DurgaPujo2026 #PandalClosing #UntilNextYearMaa #KolkataDurgaPuja PujoMemories ManiktalaChaltabagan",
+      "latest_announcement": "Every light dims, every celebration ends, but the memories of Maa stay with us forever. ❤️✨ Pandal closes tomorrow, 23rd October, at 6:00 AM. Thank you for being a part of our journey and making this Durga Puja truly unforgettable. Until next year, Maa! ❤️ — Maniktala Chaltabagan Lohapatty Durga Puja #ChaltabaganPujo #DurgaPujo2026 #PandalClosing #UntilNextYearMaa #KolkataDurgaPuja PujoMemories ManiktalaChaltabagan",
+      "latest_post_date": "2026-10-22T14:35:03+00:00",
+      "latest_post_url": "https://facebook.com/chaltabagan/posts/pfbid02VdJeNU3k6KDv5KcyCrbJBKwzy2yVv3Z1XBMv1oo8JxHTQz7Gvej4hyJCWo8cWemKl",
+      "images": [
         {
-          "url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.30808-1/327179964_1147500739255099_7021916549925467715_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=110&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=-bDGFNylsL4Q7kNvwHLPMNK&_nc_oc=Adov97w5kASko9UskLucy3cRLIyvJP8-jrlsYrJ1NMTd-nRRXJYMTHWVIhQcpczTbC8&_nc_zt=24&_nc_ht=scontent-sjc3-1.xx&_nc_gid=sfglSjf1Ay6gCDnRQR0ceA&_nc_ss=79180&oh=00_AQND_Iib1DtsAyVSPbM8dJqw4a854q0JoVg3r6UtFsAoRw&oe=6AD5BDF3",
-          "status": "pending",
-          "post_datetime": "2026-10-14T14:21:19+00:00",
-          "post_url": "https://facebook.com/chaltabagan/videos/1602871284969565",
-          "reason": "Image too small",
-          "last_checked_at": "2026-10-14T20:32:09Z"
+          "url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/859977408_1436798235253129_9202961198745637221_n.jpg?stp=dst-jpg_tt6&cstp=mx1440x1801&ctp=s590x590&_nc_cat=104&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5NPlhdkx6ocQ7kNvwH6tsYO&_nc_oc=Adq4TpYZzGIhr4U0mBrrgKI5dDapxznbqssXhKJmK9Gsl5EiTqj2GZGZuzvmPOriANo&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=X6M2wfHsJgvcI4sNHWMjNg&_nc_ss=79289&oh=00_AQP-C3wtvhgdfIxt_YIKcD5LviK-Nrl-NIEWpejCFUNabQ&oe=6AE1677E",
+          "local_file": "data/dynamic/facebook_images_2026/P029_2473ab8e25c21380.jpg",
+          "sha256": "2473ab8e25c2138046c9ff59146bda8cc8eea0eacbed13fb3a31e5aa14cdc89c",
+          "source": "scrapebadger",
+          "post_datetime": "2026-10-22T14:35:03+00:00",
+          "post_url": "https://facebook.com/chaltabagan/posts/pfbid02VdJeNU3k6KDv5KcyCrbJBKwzy2yVv3Z1XBMv1oo8JxHTQz7Gvej4hyJCWo8cWemKl",
+          "validated_by": "qwen/qwen3.8-27b",
+          "confidence": 0.95,
+          "reason": "The image features a clear, high-quality photograph of the Durga idol (specifically the multi-armed figure and Ganesha) within the pandal setting, accompanied by overlaid text announcing the closing of the pandal.",
+          "approved_at": "2026-10-23T17:03:36Z"
+        },
+        {
+          "url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/857192720_1436798238586462_1250553571608790106_n.jpg?stp=dst-jpg_tt6&cstp=mx1440x1802&ctp=s590x590&_nc_cat=105&ccb=1-7&_nc_sid=127cfc&_nc_ohc=q-qNMAX952oQ7kNvwG5lt4Z&_nc_oc=Adr0zv1ArahBM_wtM8gKloeANDFT5RbRpWOFeF-aKz2Uj6fgjtr4HkJ7Jy8ibDpTgyY&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=X6M2wfHsJgvcI4sNHWMjNg&_nc_ss=79289&oh=00_AQPON9pS_hPZ1Zqkqtm1f_IcC0OOVg_IthVlvd2Z3X0oGg&oe=6AE151C3",
+          "local_file": "data/dynamic/facebook_images_2026/P029_039a7ef54ad236af.jpg",
+          "sha256": "039a7ef54ad236afe2c218524bdbc9436c67f7094d2628b4603dfe66e8004f52",
+          "source": "scrapebadger",
+          "post_datetime": "2026-10-22T14:35:03+00:00",
+          "post_url": "https://facebook.com/chaltabagan/posts/pfbid02VdJeNU3k6KDv5KcyCrbJBKwzy2yVv3Z1XBMv1oo8JxHTQz7Gvej4hyJCWo8cWemKl",
+          "validated_by": "qwen/qwen3.8-27b",
+          "confidence": 0.95,
+          "reason": "The image features a clear, high-quality photograph of a Durga idol (specifically the hands and face) and the lion (Vahana) within the mandap, despite the overlaid text and greeting graphics.",
+          "approved_at": "2026-10-23T17:03:37Z"
         }
       ],
+      "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:28Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:24Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P050",
       "name": "Santosh Mitra Square",
       "facebook_page": "https://facebook.com/p/Santosh-Mitra-Square-Sarbojanin-Durgotsab-Samity-100064801173745",
       "facebook_verified": true,
-      "latest_update": null,
-      "latest_announcement": null,
-      "latest_post_date": null,
-      "latest_post_url": null,
+      "latest_update": "কলকাতা শহরের কয়েকটি ভালো পুজো দেখার রোড ম্যাপ সজল ঘোষের গেরুয়া সৈনিক Sajal Ghosh Sajal Ghosh BJP West Bengal @topfans Kolkata Municipal Corporation J N RAY Hospital Baranagar Kolkata Police",
+      "latest_announcement": "কলকাতা শহরের কয়েকটি ভালো পুজো দেখার রোড ম্যাপ সজল ঘোষের গেরুয়া সৈনিক Sajal Ghosh Sajal Ghosh BJP West Bengal @topfans Kolkata Municipal Corporation J N RAY Hospital Baranagar Kolkata Police",
+      "latest_post_date": "2026-10-19T18:18:43+00:00",
+      "latest_post_url": "https://facebook.com/jnrayhospital/posts/pfbid02eEqDKUCtTTGK32M2XPddh3nTFpP5KhgSFVTAZCnKeDkQA2fUJRpAQ6j3HDaUCV97l",
       "images": [],
       "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:28Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:24Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P052",
@@ -333,25 +362,34 @@
       "images": [],
       "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:29Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:24Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P054",
       "name": "Sealdah Athletic Club",
       "facebook_page": "https://facebook.com/www.srac.in",
       "facebook_verified": true,
-      "latest_update": "Our this years 2026 theme is London Bridge. There will be light show in the bridge along with automatic bridge opening. Our opening ceremony will take place on 16/10/2026. All are invited.🙏🏽",
-      "latest_announcement": "Our this years 2026 theme is London Bridge. There will be light show in the bridge along with automatic bridge opening. Our opening ceremony will take place on 16/10/2026. All are invited.🙏🏽",
-      "latest_post_date": "2026-10-14T19:20:09+00:00",
-      "latest_post_url": "https://facebook.com/www.srac.in/posts/pfbid02fpzyBhXTvdPLZRs9iUMs88wBnkuEuUZRybdqCAQda3VZQAdxedWSDDdyRm2p7J9Bl",
+      "latest_update": "Our Club Durga Puja 2026 Immersion.",
+      "latest_announcement": "Our Club Durga Puja 2026 Immersion.",
+      "latest_post_date": "2026-10-23T16:27:50+00:00",
+      "latest_post_url": "https://facebook.com/www.srac.in/videos/1410583437483267",
       "images": [],
-      "pending_images": [],
+      "pending_images": [
+        {
+          "url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-1/366063921_749070413893860_1051568973234134907_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=109&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=adi_IWPu_rgQ7kNvwFfNtxv&_nc_oc=AdrtJ8XUTo6zx0E_-75Hvvr4ut1dul83fpzXoMwo6hbuBiB50gZvao2g4Mw9pzkPC-I&_nc_zt=24&_nc_ht=scontent-ord5-1.xx&_nc_gid=lFgRWUIpu7pjcMMHRICHHw&_nc_ss=79180&oh=00_AQP40RepDm46nR4bhteknMmlJfPEIxZbpTdqbD8BXJ-XQA&oe=6AE17644",
+          "status": "pending",
+          "post_datetime": "2026-10-23T16:27:50+00:00",
+          "post_url": "https://facebook.com/www.srac.in/videos/1410583437483267",
+          "reason": "Image too small",
+          "last_checked_at": "2026-10-23T17:04:34Z"
+        }
+      ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:29Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:24Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P055",
@@ -365,9 +403,9 @@
       "images": [],
       "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:29Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:24Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P056",
@@ -381,9 +419,9 @@
       "images": [],
       "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:29Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:25Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P058",
@@ -397,125 +435,141 @@
       "images": [],
       "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:29Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:25Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P083",
       "name": "Chetla Agrani",
       "facebook_page": "https://facebook.com/ChetlaAgraniClub",
       "facebook_verified": true,
-      "latest_update": null,
-      "latest_announcement": null,
-      "latest_post_date": null,
-      "latest_post_url": null,
+      "latest_update": "উৎসবের আনন্দে, অগ্রণীর প্রাণকেন্দ্রে।। #ChetlaAgrani #ChetlaAgraniClub #DurgaPuja #DurgaPuja2026 #KolkataDurgaPuja #KolkataPujo #KolkataReels #DurgaPujaReels #PujoVibes #PandalHopping #MaaDurga #DurgaPujaPandals #KolkataDiaries #‌jayjagannath #manima",
+      "latest_announcement": "উৎসবের আনন্দে, অগ্রণীর প্রাণকেন্দ্রে।। #ChetlaAgrani #ChetlaAgraniClub #DurgaPuja #DurgaPuja2026 #KolkataDurgaPuja #KolkataPujo #KolkataReels #DurgaPujaReels #PujoVibes #PandalHopping #MaaDurga #DurgaPujaPandals #KolkataDiaries #‌jayjagannath #manima",
+      "latest_post_date": "2026-10-22T17:07:53+00:00",
+      "latest_post_url": "https://facebook.com/reel/1836606090802322",
       "images": [],
-      "pending_images": [],
+      "pending_images": [
+        {
+          "url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-1/395588025_791900902948854_874629702297964804_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=104&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=29DV_23v9BgQ7kNvwFWzAbk&_nc_oc=Adrx44IgcsIY0LB180PCd1ImYbBARnTyAyfZ1my1uhTdQmXG27HRZ38eInSiH5-pb18&_nc_zt=24&_nc_ht=scontent-phl2-1.xx&_nc_gid=86jPgs1W9epr28LWMu_DtA&_nc_ss=79180&oh=00_AQO_v2pknnc4ZRva6_FPELdAZ4jAYp1CBBY__jZZxB7yJQ&oe=6AE155B5",
+          "status": "pending",
+          "post_datetime": "2026-10-22T17:07:53+00:00",
+          "post_url": "https://facebook.com/reel/1836606090802322",
+          "reason": "Image too small",
+          "last_checked_at": "2026-10-23T17:05:36Z"
+        }
+      ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:29Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:25Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P084",
       "name": "Tridhara Sammilani",
       "facebook_page": "https://facebook.com/Tridharaakalbodhan",
       "facebook_verified": true,
-      "latest_update": null,
-      "latest_announcement": null,
-      "latest_post_date": "2026-10-14T19:30:02+00:00",
-      "latest_post_url": "https://facebook.com/Tridharaakalbodhan/videos/953799121129370",
+      "latest_update": "দেখতে দেখতে ১৬ বছর !! ২০২৭ এ ত্রিধারাতে, আবারও গৌরাঙ্গ কুইলা নতুন চমকের অপেক্ষায় !! #tridhara #durgapuja2027 #trending #idol #puja",
+      "latest_announcement": "দেখতে দেখতে ১৬ বছর !! ২০২৭ এ ত্রিধারাতে, আবারও গৌরাঙ্গ কুইলা নতুন চমকের অপেক্ষায় !! #tridhara #durgapuja2027 #trending #idol #puja",
+      "latest_post_date": "2026-10-23T14:03:24+00:00",
+      "latest_post_url": "https://facebook.com/Tridharaakalbodhan/posts/pfbid02c6fGWGiEjnu3rYi2E2YtRG1bmiBTxu2z5UPeijZqSzEVujX9zE7kxAfMu2m7CKuDl",
       "images": [],
-      "pending_images": [
-        {
-          "url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-1/843353617_1596686819155177_3736756941465447787_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=111&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=ZF8_3WS4PQAQ7kNvwGz6RVM&_nc_oc=AdqA8cUWsfes9xUc5gG7jtHE22lx_rdbf3IrT-4Q-XsOGK6mWp72nfyb3J4XuMEziCk&_nc_zt=24&_nc_ht=scontent-lax3-2.xx&_nc_gid=rqEAmaxA6XTpdlZahgFmyQ&_nc_ss=79180&oh=00_AQNqLfUZ3S1Pti_rMMSwHaOm16VkO0NENSKXmVbvPNzxDA&oe=6AD5CC14",
-          "status": "pending",
-          "post_datetime": "2026-10-14T19:30:02+00:00",
-          "post_url": "https://facebook.com/Tridharaakalbodhan/videos/953799121129370",
-          "reason": "Image too small",
-          "last_checked_at": "2026-10-14T20:34:12Z"
-        }
-      ],
+      "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:29Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:25Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P085",
       "name": "Ballygunge Cultural",
       "facebook_page": "https://facebook.com/BCA1951",
       "facebook_verified": true,
-      "latest_update": "শুভ চতুর্থী..কলকাতা র প্রাণের পুজোতে কবে আসবেন ?? #pranerpujo #শুভচতুর্থী #durgapuja #durgapujavibes",
-      "latest_announcement": "শুভ চতুর্থী..কলকাতা র প্রাণের পুজোতে কবে আসবেন ?? #pranerpujo #শুভচতুর্থী #durgapuja #durgapujavibes",
-      "latest_post_date": "2026-10-14T17:26:14+00:00",
-      "latest_post_url": "https://facebook.com/BCA1951/videos/1096769629664176",
-      "images": [],
-      "pending_images": [
+      "latest_update": "বালিগঞ্জ কালচারাল এসোসিয়েশনের পক্ষ থেকে সকলকে জানাই শুভ বিজয়ার আন্তরিক প্রীতি ও শুভেচ্ছা। মা দুর্গার আশীর্বাদে সবার জীবন ভরে উঠুক সুখ, শান্তি ও সমৃদ্ধিতে। দূর হোক সকল দুঃখ-কষ্ট, মুছে যাক সকল অন্ধকার। প্রিয়জন- পরিজনদের সঙ্গে আনন্দে কাটুক প্রতিটি মুহূর্ত। জয় মা দুর্গা। আসছে বছর আবার হবে। #শুভবিজয়া #ঐতিহ্য #kolkatarpranerpujo #SubhoBijoya #durgaartfestival #BallygungeCultural #BallygungeCulturalAssociation",
+      "latest_announcement": "বালিগঞ্জ কালচারাল এসোসিয়েশনের পক্ষ থেকে সকলকে জানাই শুভ বিজয়ার আন্তরিক প্রীতি ও শুভেচ্ছা। মা দুর্গার আশীর্বাদে সবার জীবন ভরে উঠুক সুখ, শান্তি ও সমৃদ্ধিতে। দূর হোক সকল দুঃখ-কষ্ট, মুছে যাক সকল অন্ধকার। প্রিয়জন- পরিজনদের সঙ্গে আনন্দে কাটুক প্রতিটি মুহূর্ত। জয় মা দুর্গা। আসছে বছর আবার হবে। #শুভবিজয়া #ঐতিহ্য #kolkatarpranerpujo #SubhoBijoya #durgaartfestival #BallygungeCultural #BallygungeCulturalAssociation",
+      "latest_post_date": "2026-10-23T07:59:17+00:00",
+      "latest_post_url": "https://facebook.com/BCA1951/posts/pfbid02BJh1gWUd4Me2xCgQa7K24btDx9y5bdfwPgqHm8oP9WdMwRnKsUdqzKeFBZVp79Sul",
+      "images": [
         {
-          "url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-1/843523114_1556545156509755_8721252825672355310_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=110&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=KB2NkwYgJkUQ7kNvwHTdEzY&_nc_oc=Adr09mXeO9rHE1BnbfPvOsrEUhWsqy1UcLU5iq3_UTLpcfwsMPyiHP6HZLUdqPfpAeo&_nc_zt=24&_nc_ht=scontent-iad3-1.xx&_nc_gid=_e3lnW0dUETBhTXevTPccA&_nc_ss=79180&oh=00_AQN_PZO9a0IIKIcBqdMWSX5Dui9qcZKkbP2lv2YxCD3CGg&oe=6AD5BF1F",
-          "status": "pending",
-          "post_datetime": "2026-10-14T17:26:14+00:00",
-          "post_url": "https://facebook.com/BCA1951/videos/1096769629664176",
-          "reason": "Image too small",
-          "last_checked_at": "2026-10-14T20:34:20Z"
+          "url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/863541499_1567346522096285_4876283288463776603_n.jpg?stp=dst-jpg_tt6&cstp=mx1764x2048&ctp=s590x590&_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3sJE8LTXgtoQ7kNvwHN2XIp&_nc_oc=Adr_RaZhhq7uTUzkGuzVpqBipZqPpWoVy9xi9CRG2bbIfZzhsV7yKM023PN8m8a74Xc&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=Sbp9UaIm63k_CF6Npp469Q&_nc_ss=79289&oh=00_AQN-zWc6NKDYWuvQUVMMf4TfE5gHzlo2fllE-zPhC3j0gg&oe=6AE1677A",
+          "local_file": "data/dynamic/facebook_images_2026/P085_dcf300250267c357.jpg",
+          "sha256": "dcf300250267c357e504fc89eb92596a0f667b234ee419a0e536e0ff7983a76f",
+          "source": "scrapebadger",
+          "post_datetime": "2026-10-23T07:59:17+00:00",
+          "post_url": "https://facebook.com/BCA1951/posts/pfbid02BJh1gWUd4Me2xCgQa7K24btDx9y5bdfwPgqHm8oP9WdMwRnKsUdqzKeFBZVp79Sul",
+          "validated_by": "cached_vision",
+          "confidence": 0.95,
+          "reason": "The image features a clear and prominent view of a Durga idol (specifically a seated, multi-armed representation) amidst a decorative setting with flowers and water, which falls under the criteria of featuring a Durga idol/mandap.",
+          "approved_at": "2026-10-23T16:41:49Z"
+        },
+        {
+          "url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/863541499_1567346522096285_4876283288463776603_n.jpg?stp=dst-jpg_tt6&cstp=mx1764x2048&ctp=s590x590&_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3sJE8LTXgtoQ7kNvwHN2XIp&_nc_oc=Adr_RaZhhq7uTUzkGuzVpqBipZqPpWoVy9xi9CRG2bbIfZzhsV7yKM023PN8m8a74Xc&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=Sbp9UaIm63k_CF6Npp469Q&_nc_ss=79289&oh=00_AQN-zWc6NKDYWuvQUVMMf4TfE5gHzlo2fllE-zPhC3j0gg&oe=6AE1677A",
+          "local_file": "data/dynamic/facebook_images_2026/P085_dcf300250267c357.jpg",
+          "sha256": "dcf300250267c357e504fc89eb92596a0f667b234ee419a0e536e0ff7983a76f",
+          "source": "scrapebadger",
+          "post_datetime": "2026-10-23T07:59:17+00:00",
+          "post_url": "https://facebook.com/BCA1951/posts/pfbid02BJh1gWUd4Me2xCgQa7K24btDx9y5bdfwPgqHm8oP9WdMwRnKsUdqzKeFBZVp79Sul",
+          "validated_by": "qwen/qwen3.8-27b",
+          "confidence": 0.95,
+          "reason": "The image features a clear and prominent view of a Durga idol (specifically a seated, multi-armed representation) amidst a decorative setting with flowers and water, which falls under the criteria of featuring a Durga idol/mandap.",
+          "approved_at": "2026-10-23T17:06:38Z"
         }
       ],
+      "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:29Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:25Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P090",
       "name": "Bakul Bagan",
       "facebook_page": "https://facebook.com/bakulbagan",
       "facebook_verified": true,
-      "latest_update": "Chaturthir adda Bakul Bagan Sarbojanin Durgotsab #durgapuja #BakulBagan #ExploreMore #kolkatadiaries #StreetStyle #Adda #bangalitradition",
-      "latest_announcement": "Chaturthir adda Bakul Bagan Sarbojanin Durgotsab #durgapuja #BakulBagan #ExploreMore #kolkatadiaries #StreetStyle #Adda #bangalitradition",
-      "latest_post_date": "2026-10-14T15:45:48+00:00",
-      "latest_post_url": "https://facebook.com/bakulbagan/posts/pfbid02wxvyFoF7tiNHLQJsdiKYNu9sH3q9Z8Mmc7k2AFFrAFbtVfeRhkon5dzWLTw9yX72l",
+      "latest_update": null,
+      "latest_announcement": null,
+      "latest_post_date": "2026-10-22T18:14:55+00:00",
+      "latest_post_url": "https://facebook.com/bakulbagan/videos/1654779246355153",
       "images": [],
       "pending_images": [
         {
-          "url": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.30808-1/742031592_1461627169341810_8938176683633028823_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=107&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=itTDddFuLuUQ7kNvwFNOPdg&_nc_oc=AdpTQ8cIhEZbs5JIhhwugtTT8yYJKoEq78XYPgSMBebloud27VRzX7FkZFST9vjiQMs&_nc_zt=24&_nc_ht=scontent-bos5-1.xx&_nc_gid=8p7qqML9hJcAv7E9JDbLGQ&_nc_ss=79180&oh=00_AQNO6X_2Qtj5tY3JNFjgfBSI5dz-qLR-Pu3tQarcXugnxA&oe=6AD5A243",
+          "url": "https://scontent.fhnl3-1.fna.fbcdn.net/v/t39.30808-1/853741871_1553752526795940_8171148142132317539_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=imsGwgyIBq4Q7kNvwE9mE0b&_nc_oc=AdqantB3FERXAXKH4AQlKyGiYgtBF_V7jyk_kXwmxWu5Z2loI7vo0kO4U70A2pkzsCM&_nc_zt=24&_nc_ht=scontent.fhnl3-1.fna&_nc_gid=7tELump3tbvSgUdJlWuNtQ&_nc_ss=7a180&oh=00_AQNCCookycIVMVhoGXtA38ZPyHNKzhYkm9El564RSRfS4Q&oe=6AE177BE",
           "status": "pending",
-          "post_datetime": "2026-10-14T15:45:48+00:00",
-          "post_url": "https://facebook.com/bakulbagan/posts/pfbid02wxvyFoF7tiNHLQJsdiKYNu9sH3q9Z8Mmc7k2AFFrAFbtVfeRhkon5dzWLTw9yX72l",
+          "post_datetime": "2026-10-22T18:14:55+00:00",
+          "post_url": "https://facebook.com/bakulbagan/videos/1654779246355153",
           "reason": "Image too small",
-          "last_checked_at": "2026-10-14T20:34:28Z"
+          "last_checked_at": "2026-10-23T17:06:43Z"
         }
       ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:53:29Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:25Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P091",
       "name": "66 Pally",
       "facebook_page": "https://facebook.com/66pallyClub",
       "facebook_verified": true,
-      "latest_update": "Thank you for the appreciation.! Todays Story",
-      "latest_announcement": "Thank you for the appreciation.! Todays Story",
-      "latest_post_date": "2026-10-14T12:54:28+00:00",
-      "latest_post_url": "https://facebook.com/66pallyClub/posts/pfbid0RSXY5a8oXJvfamnfPrinvaeQYfkM4yLkUvvMHN7yLoPahp3a1xwSbaXcw8pLD1ezl",
+      "latest_update": "Discover the spiritual significance of Sandhi Puja (সন্ধি পূজা), the sacred ritual marking the transition between Ashtami and Navami during Durga Puja, celebrating the divine power of Maa Durga. 🙏🌺 #Sandhipuja #DurgaPuja2026 #durgapuja #durgapujaspecial #durgapujaspecial",
+      "latest_announcement": "Discover the spiritual significance of Sandhi Puja (সন্ধি পূজা), the sacred ritual marking the transition between Ashtami and Navami during Durga Puja, celebrating the divine power of Maa Durga. 🙏🌺 #Sandhipuja #DurgaPuja2026 #durgapuja #durgapujaspecial #durgapujaspecial",
+      "latest_post_date": "2026-10-19T04:59:05+00:00",
+      "latest_post_url": "https://facebook.com/reel/1154307030593395",
       "images": [],
       "pending_images": [
         {
-          "url": "https://scontent-hou1-1.xx.fbcdn.net/v/t39.30808-1/801582062_1505549951611836_7848371613105344561_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=101&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=e5HKf4VB31YQ7kNvwFsjNDO&_nc_oc=AdqFSx6HKVZ8cz4uTPGi9pWBm3qGRBVkfoOdddtupU4vJMiI4Go5mVuW9BMojTn3zm0&_nc_zt=24&_nc_ht=scontent-hou1-1.xx&_nc_gid=80MpOXBdlmh_RIoO3KOOBw&_nc_ss=79180&oh=00_AQPjbUnCMRLIPhUzRoXOKsIvsvrP55Ujnp7q4fdJBpFIQg&oe=6AD5B829",
+          "url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-1/801582062_1505549951611836_7848371613105344561_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=101&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=QwDUazOhgqoQ7kNvwFFvW6I&_nc_oc=AdoF1wDCXX8CpaZEiCMRaEIO9TvKbNbBq0bgItT2BEBYYC1miu-644DlQ6ojfPHxuwc&_nc_zt=24&_nc_ht=scontent-lax7-1.xx&_nc_gid=uU1qAJOLnRkFElIqJLHUDQ&_nc_ss=79180&oh=00_AQPM3wWd3csOQOt3PsoU32Kkf2cliqiuuTEoXRL6LQnmYw&oe=6AE15D69",
           "status": "pending",
-          "post_datetime": "2026-10-14T12:54:28+00:00",
-          "post_url": "https://facebook.com/66pallyClub/posts/pfbid0RSXY5a8oXJvfamnfPrinvaeQYfkM4yLkUvvMHN7yLoPahp3a1xwSbaXcw8pLD1ezl",
+          "post_datetime": "2026-10-19T04:59:05+00:00",
+          "post_url": "https://facebook.com/reel/1154307030593395",
           "reason": "Image too small",
-          "last_checked_at": "2026-10-14T18:57:10Z"
+          "last_checked_at": "2026-10-23T17:07:04Z"
         }
       ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:54:32Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:25Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P092",
@@ -524,46 +578,89 @@
       "facebook_verified": true,
       "latest_update": null,
       "latest_announcement": null,
-      "latest_post_date": null,
-      "latest_post_url": null,
+      "latest_post_date": "2026-10-23T15:59:06+00:00",
+      "latest_post_url": "https://facebook.com/badamtalaasharsanghabas/videos/1679480737226104",
       "images": [],
-      "pending_images": [],
+      "pending_images": [
+        {
+          "url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-1/503490816_1234480315354794_3251887474292672724_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=110&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=mqKUCnqlUVwQ7kNvwHTG-2I&_nc_oc=AdqtPc_ZBauju9sdtFEZh48MohhrlL5zyDEZMXg1e78CREEmLb5tClB8jIruBfa-qws&_nc_zt=24&_nc_ht=scontent-lga3-1.xx&_nc_gid=UBhOCAhM3P__tz10G41BNA&_nc_ss=79180&oh=00_AQOVa2ofeHxHbpTKuK3FJpKrqruJIzfWlvtK4dGtIBtA6Q&oe=6AE16FBE",
+          "status": "pending",
+          "post_datetime": "2026-10-23T15:59:06+00:00",
+          "post_url": "https://facebook.com/badamtalaasharsanghabas/videos/1679480737226104",
+          "reason": "Image too small",
+          "last_checked_at": "2026-10-23T17:07:42Z"
+        }
+      ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:55:34Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:25Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P093",
       "name": "Deshapriya Park",
       "facebook_page": "https://facebook.com/Deshapriyaparkdurgotsab",
       "facebook_verified": true,
-      "latest_update": null,
-      "latest_announcement": null,
-      "latest_post_date": null,
-      "latest_post_url": null,
-      "images": [],
+      "latest_update": "To watch our theme song 2026 on our youtube channel, click on the link below https://youtu.be/k83azZvZ-KI?si=7idhnjI8lzIMffiS",
+      "latest_announcement": "To watch our theme song 2026 on our youtube channel, click on the link below https://youtu.be/k83azZvZ-KI?si=7idhnjI8lzIMffiS",
+      "latest_post_date": "2026-10-23T08:39:03+00:00",
+      "latest_post_url": "https://facebook.com/Deshapriyaparkdurgotsab/posts/pfbid02QibSqM6PfxKAidKYbkeiVgTthQAtf4qupJazYD86ZYw838XFRMQiakotGhq8x1aql",
+      "images": [
+        {
+          "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/863293229_1447506150857313_4351424981834490039_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x804&ctp=p180x540&_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=h8XcZYyK_d8Q7kNvwHfp7Ov&_nc_oc=AdpY5_t76tQaVev-TlBbdVs5MENBApoF11-aMsDICQsuO85ofbKwErRRga_GSzczNFA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=0XKTJQHn6FNohIUafDIavA&_nc_ss=79289&oh=00_AQOOcROJtN1xBH8FeV3UjBkhNnE68sBhl_je-00JARqQzw&oe=6AE174F9",
+          "local_file": "data/dynamic/facebook_images_2026/P093_61e9f8be64afabe6.jpg",
+          "sha256": "61e9f8be64afabe621f3e494587bc58b93509beedd417a4f9f1ea3230956989e",
+          "source": "scrapebadger",
+          "post_datetime": "2026-10-23T08:39:03+00:00",
+          "post_url": "https://facebook.com/Deshapriyaparkdurgotsab/posts/pfbid02QibSqM6PfxKAidKYbkeiVgTthQAtf4qupJazYD86ZYw838XFRMQiakotGhq8x1aql",
+          "validated_by": "cached_vision",
+          "confidence": 0.95,
+          "reason": "The image clearly features a detailed photograph of a Durga idol with an ornate mandap/architecture in the background, which is a legitimate part of the pandal, despite the overlaid text and portrait.",
+          "approved_at": "2026-10-23T16:42:50Z"
+        },
+        {
+          "url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/863293229_1447506150857313_4351424981834490039_n.jpg?stp=dst-jpg_tt6&cstp=mx1920x804&ctp=p180x540&_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=h8XcZYyK_d8Q7kNvwHfp7Ov&_nc_oc=AdpY5_t76tQaVev-TlBbdVs5MENBApoF11-aMsDICQsuO85ofbKwErRRga_GSzczNFA&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=0XKTJQHn6FNohIUafDIavA&_nc_ss=79289&oh=00_AQOOcROJtN1xBH8FeV3UjBkhNnE68sBhl_je-00JARqQzw&oe=6AE174F9",
+          "local_file": "data/dynamic/facebook_images_2026/P093_61e9f8be64afabe6.jpg",
+          "sha256": "61e9f8be64afabe621f3e494587bc58b93509beedd417a4f9f1ea3230956989e",
+          "source": "scrapebadger",
+          "post_datetime": "2026-10-23T08:39:03+00:00",
+          "post_url": "https://facebook.com/Deshapriyaparkdurgotsab/posts/pfbid02QibSqM6PfxKAidKYbkeiVgTthQAtf4qupJazYD86ZYw838XFRMQiakotGhq8x1aql",
+          "validated_by": "qwen/qwen3.8-27b",
+          "confidence": 0.95,
+          "reason": "The image clearly features a detailed photograph of a Durga idol with an ornate mandap/architecture in the background, which is a legitimate part of the pandal, despite the overlaid text and portrait.",
+          "approved_at": "2026-10-23T17:08:05Z"
+        }
+      ],
       "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:56:36Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:25Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P096",
       "name": "Singhi Park",
       "facebook_page": "https://facebook.com/SinghiParkSarbojaninDurgaPujaCommittee",
       "facebook_verified": true,
-      "latest_update": null,
-      "latest_announcement": null,
-      "latest_post_date": null,
-      "latest_post_url": null,
+      "latest_update": "Bisarjan scenes 2026। Singhipark Durgapuja ❤️",
+      "latest_announcement": "Bisarjan scenes 2026। Singhipark Durgapuja ❤️",
+      "latest_post_date": "2026-10-23T05:02:03+00:00",
+      "latest_post_url": "https://facebook.com/reel/1432469648322942",
       "images": [],
-      "pending_images": [],
+      "pending_images": [
+        {
+          "url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-1/735625183_4455136388074761_5852730690711067030_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=110&ccb=1-7&_nc_sid=1d2534&_nc_ohc=2fzUZxHEWLMQ7kNvwH3Gw4A&_nc_oc=AdpJRHHpKtSNEgpiW-YjmtaxewDaojNs7DvMgID_Kafd4gPdf9dFTpZJ8zXUpuXBW9A&_nc_zt=24&_nc_ht=scontent-atl3-1.xx&_nc_gid=M9k9jnbjP3_10BNXYdbtWA&_nc_ss=79180&oh=00_AQOiQn3z2qd4glCPD3q_m99QcdNOodAeq8q_Jb5Z14CWEw&oe=6AE18048",
+          "status": "pending",
+          "post_datetime": "2026-10-23T05:02:03+00:00",
+          "post_url": "https://facebook.com/reel/1432469648322942",
+          "reason": "Image too small",
+          "last_checked_at": "2026-10-23T17:09:16Z"
+        }
+      ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:57:38Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
-      "freshness_window_days": 1
+      "last_scraped_at": "2026-10-24T18:42:26Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
+      "freshness_window_days": 6
     },
     {
       "pandal_id": "P097",
@@ -572,13 +669,22 @@
       "facebook_verified": true,
       "latest_update": null,
       "latest_announcement": null,
-      "latest_post_date": null,
-      "latest_post_url": null,
+      "latest_post_date": "2026-10-22T18:42:50+00:00",
+      "latest_post_url": "https://facebook.com/ekdaliaevergreen/videos/1423126660023949",
       "images": [],
-      "pending_images": [],
+      "pending_images": [
+        {
+          "url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/853442879_1502981668519455_4745614382662157291_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=107&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=YrDjzRQZOpgQ7kNvwEp_7Un&_nc_oc=AdrPwMVGIXI51Re9SZquIem-y4iytAcQYsZX4ViCpeY7nz07waG4DGZPfsWCY4PsnMo&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&_nc_gid=tA1blE54C1IIjR4mFWYeXA&_nc_ss=79180&oh=00_AQNGCBXbg6Io6j2peP-wR4y9otY5upJa_ES3zQYSwdV4sQ&oe=6AE16722",
+          "status": "pending",
+          "post_datetime": "2026-10-22T18:42:50+00:00",
+          "post_url": "https://facebook.com/ekdaliaevergreen/videos/1423126660023949",
+          "reason": "Image too small",
+          "last_checked_at": "2026-10-23T16:43:43Z"
+        }
+      ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:58:41Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
+      "last_scraped_at": "2026-10-24T18:42:26Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
       "freshness_window_days": 1
     },
     {
@@ -593,8 +699,8 @@
       "images": [],
       "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T06:59:43Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
+      "last_scraped_at": "2026-10-24T18:42:26Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
       "freshness_window_days": 1
     },
     {
@@ -609,8 +715,8 @@
       "images": [],
       "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T07:00:45Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
+      "last_scraped_at": "2026-10-24T18:42:26Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
       "freshness_window_days": 1
     },
     {
@@ -620,13 +726,22 @@
       "facebook_verified": true,
       "latest_update": null,
       "latest_announcement": null,
-      "latest_post_date": null,
-      "latest_post_url": null,
+      "latest_post_date": "2026-10-23T13:51:39+00:00",
+      "latest_post_url": "https://facebook.com/mudialiclubdurgapuja/posts/pfbid0TjfBWDCBSXH692pWp6gBPgbTRh2DKRCfzkzzjZwh1y5uASrh7zk6nM5Gcnvcag9wl",
       "images": [],
-      "pending_images": [],
+      "pending_images": [
+        {
+          "url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-1/552878595_1193464156150823_4101845184800696590_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=104&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=8AjsD6fS2tgQ7kNvwGjptQh&_nc_oc=AdpoaRi0u-zgbLhVI39Dp6W8vGZJER7ZaGXpUx0W9xMWRyLK4iEAWMFo3HkqPbCflCY&_nc_zt=24&_nc_ht=scontent-dfw5-2.xx&_nc_gid=SxZSAbf9hRp5RQJxsnhJ6Q&_nc_ss=7a180&oh=00_AQMsAWPCiTCjYIc6U6JD0kQ5MiM1WmX0cLYNxiJ0e7oLTg&oe=6AE16492",
+          "status": "pending",
+          "post_datetime": "2026-10-23T13:51:39+00:00",
+          "post_url": "https://facebook.com/mudialiclubdurgapuja/posts/pfbid0TjfBWDCBSXH692pWp6gBPgbTRh2DKRCfzkzzjZwh1y5uASrh7zk6nM5Gcnvcag9wl",
+          "reason": "Image too small",
+          "last_checked_at": "2026-10-23T16:44:34Z"
+        }
+      ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T07:01:47Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
+      "last_scraped_at": "2026-10-24T18:42:26Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
       "freshness_window_days": 1
     },
     {
@@ -641,8 +756,8 @@
       "images": [],
       "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T07:02:49Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
+      "last_scraped_at": "2026-10-24T18:42:26Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
       "freshness_window_days": 1
     },
     {
@@ -652,13 +767,22 @@
       "facebook_verified": true,
       "latest_update": null,
       "latest_announcement": null,
-      "latest_post_date": null,
-      "latest_post_url": null,
+      "latest_post_date": "2026-10-23T15:43:26+00:00",
+      "latest_post_url": "https://facebook.com/100064769104330/videos/1386908539878955",
       "images": [],
-      "pending_images": [],
+      "pending_images": [
+        {
+          "url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-1/299121663_5473024062760799_1566200103768590140_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=107&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=CwfUmS1eVx4Q7kNvwGJCNAk&_nc_oc=Adqa4QRn7uZjFgs2mFkN5MHZCzIaeYm6fhC5kP9raTYnAK5T8B25sUfbd3lG7dmpyfI&_nc_zt=24&_nc_ht=scontent-sjc6-1.xx&_nc_gid=5p6IefPyoZ9XT9omNgarTA&_nc_ss=79180&oh=00_AQPMGjwHqzXgkzft2ooeljjsPjgX-LdfAu9dk15T5VkqqA&oe=6AE170D9",
+          "status": "pending",
+          "post_datetime": "2026-10-23T15:43:26+00:00",
+          "post_url": "https://facebook.com/100064769104330/videos/1386908539878955",
+          "reason": "Image too small",
+          "last_checked_at": "2026-10-23T16:44:56Z"
+        }
+      ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T07:03:52Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
+      "last_scraped_at": "2026-10-24T18:42:26Z",
+      "last_error": "{'error': 'insufficient_credits', 'message': \"You've run out of API credits and this key keeps retrying. Requests will keep failing until you purchase more credits — please stop or slow down this client.\", 'help': 'Visit your dashboard to purchase additional credits or upgrade your plan.', 'upgrade_url': 'https://scrapebadger.com/dashboard/billing', 'free_credits_url': 'https://scrapebadger.com/dashboard/free-credits', 'pricing_url': 'https://scrapebadger.com/pricing'}",
       "freshness_window_days": 1
     },
     {
@@ -668,13 +792,22 @@
       "facebook_verified": true,
       "latest_update": null,
       "latest_announcement": null,
-      "latest_post_date": null,
-      "latest_post_url": null,
+      "latest_post_date": "2026-10-23T16:17:48+00:00",
+      "latest_post_url": "https://facebook.com/lakepally/videos/1108339395315081",
       "images": [],
-      "pending_images": [],
+      "pending_images": [
+        {
+          "url": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.30808-1/845067407_1565203882317970_3651449734628785963_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=100&ccb=1-7&_nc_sid=2d3e12&_nc_ohc=cOF1CbD0QiIQ7kNvwHVIO3L&_nc_oc=Adp_PZ6WZ4hZgxBbZ7-3OWiSuu62owx-b4O_hwlMkFNPv81_VeZFV3tRZxsf36B26ZM&_nc_zt=24&_nc_ht=scontent-atl3-1.xx&_nc_gid=yMxEJw8MNmazbqF7oEk82g&_nc_ss=79180&oh=00_AQO-k9rtnsIASF-BvJ9aVkQ8-tYXLyHvA3fKjnAAm9K8rA&oe=6AE17B3E",
+          "status": "pending",
+          "post_datetime": "2026-10-23T16:17:48+00:00",
+          "post_url": "https://facebook.com/lakepally/videos/1108339395315081",
+          "reason": "Image too small",
+          "last_checked_at": "2026-10-23T16:45:36Z"
+        }
+      ],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T07:03:52Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
+      "last_scraped_at": "2026-10-23T17:09:17Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
       "freshness_window_days": 1
     },
     {
@@ -689,8 +822,8 @@
       "images": [],
       "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T07:03:52Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
+      "last_scraped_at": "2026-10-23T17:09:17Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
       "freshness_window_days": 1
     },
     {
@@ -705,8 +838,8 @@
       "images": [],
       "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T07:03:52Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
+      "last_scraped_at": "2026-10-23T17:09:17Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
       "freshness_window_days": 1
     },
     {
@@ -721,8 +854,8 @@
       "images": [],
       "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T07:03:52Z",
-      "last_error": "{\"detail\":\"Invalid or expired API key.\"}",
+      "last_scraped_at": "2026-10-23T17:09:17Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
       "freshness_window_days": 1
     },
     {
@@ -737,8 +870,8 @@
       "images": [],
       "pending_images": [],
       "scrape_status": "stale",
-      "last_scraped_at": "2026-10-15T07:03:52Z",
-      "last_error": "Local ScrapeBadger budget exhausted",
+      "last_scraped_at": "2026-10-23T17:09:17Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
       "freshness_window_days": 1
     },
     {
@@ -752,9 +885,9 @@
       "latest_post_url": null,
       "images": [],
       "pending_images": [],
-      "scrape_status": "error",
-      "last_scraped_at": "2026-10-11T11:00:03Z",
-      "last_error": "You've run out of API credits. Please purchase more credits to continue using the API.",
+      "scrape_status": "stale",
+      "last_scraped_at": "2026-10-23T17:09:18Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
       "freshness_window_days": 1
     },
     {
@@ -762,15 +895,15 @@
       "name": "Prafullakanan Paschim Adhibasi Brinda",
       "facebook_page": "https://facebook.com/p/Prafullakanan-poschim-Adhibasibrinda-100064728934615",
       "facebook_verified": true,
-      "latest_update": null,
-      "latest_announcement": null,
-      "latest_post_date": null,
-      "latest_post_url": null,
+      "latest_update": "শুভ বিজয়া... বিদায় মানেই শেষ নয়, বিদায় মানেই আবার ফিরে আসার অপেক্ষা। মা দুর্গার আশীর্বাদে সকলের জীবন ভরে উঠুক সুখ, শান্তি, সমৃদ্ধি ও সম্প্রীতিতে।... #শুভবিজয়া #ShubhoBijoya #DurgaPuja #Kestopur #CommunityTogetherness #UnityAndHumanity #BengaliCulture #BijoyaDashami",
+      "latest_announcement": "শুভ বিজয়া... বিদায় মানেই শেষ নয়, বিদায় মানেই আবার ফিরে আসার অপেক্ষা। মা দুর্গার আশীর্বাদে সকলের জীবন ভরে উঠুক সুখ, শান্তি, সমৃদ্ধি ও সম্প্রীতিতে।... #শুভবিজয়া #ShubhoBijoya #DurgaPuja #Kestopur #CommunityTogetherness #UnityAndHumanity #BengaliCulture #BijoyaDashami",
+      "latest_post_date": "2026-10-23T11:18:07+00:00",
+      "latest_post_url": "https://facebook.com/permalink.php?story_fbid=pfbid037mvMTHT2w9ZDRHBd4Fn73SVzFwFcVKUngCiuW6QDjkNE3m7EhiNfxG86GsCb9hRtl&id=100064728934615",
       "images": [],
       "pending_images": [],
-      "scrape_status": "error",
-      "last_scraped_at": "2026-10-11T11:00:03Z",
-      "last_error": "You've run out of API credits. Please purchase more credits to continue using the API.",
+      "scrape_status": "stale",
+      "last_scraped_at": "2026-10-23T17:09:18Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
       "freshness_window_days": 1
     },
     {
@@ -780,13 +913,22 @@
       "facebook_verified": true,
       "latest_update": null,
       "latest_announcement": null,
-      "latest_post_date": null,
-      "latest_post_url": null,
+      "latest_post_date": "2026-10-23T15:32:12+00:00",
+      "latest_post_url": "https://facebook.com/masterda.smritisangha/videos/1898967711074908",
       "images": [],
-      "pending_images": [],
-      "scrape_status": "error",
-      "last_scraped_at": "2026-10-11T11:10:03Z",
-      "last_error": "You've run out of API credits. Please purchase more credits to continue using the API.",
+      "pending_images": [
+        {
+          "url": "https://scontent-bos5-1.xx.fbcdn.net/v/t39.30808-1/845569261_2127846778091585_427814918663547467_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=102&ccb=1-7&_nc_sid=1d2534&_nc_ohc=zV0WyqAtQTQQ7kNvwFIrw5j&_nc_oc=AdoXFQAO24984UHwPICTOyHCuXPGE8wGF78--gDlarYJ5s7RbtktiFqRT_xj5RgpnrQ&_nc_zt=24&_nc_ht=scontent-bos5-1.xx&_nc_gid=l3BwswZ4DI4M9kkdrb0KFA&_nc_ss=79180&oh=00_AQO6fGoO6R4boWdmW_aunGHcSAyBrgwp-BmhA4awdw6FMg&oe=6AE148E8",
+          "status": "pending",
+          "post_datetime": "2026-10-23T15:32:12+00:00",
+          "post_url": "https://facebook.com/masterda.smritisangha/videos/1898967711074908",
+          "reason": "Image too small",
+          "last_checked_at": "2026-10-23T16:47:00Z"
+        }
+      ],
+      "scrape_status": "stale",
+      "last_scraped_at": "2026-10-23T17:09:18Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
       "freshness_window_days": 1
     },
     {
@@ -794,15 +936,24 @@
       "name": "New Town Sarbojanin",
       "facebook_page": "https://facebook.com/NewtownSarbojanin",
       "facebook_verified": true,
-      "latest_update": null,
-      "latest_announcement": null,
-      "latest_post_date": null,
-      "latest_post_url": null,
+      "latest_update": "বিদায় বেলায়❤️!! 📌 NEWTOWN SABOJONIN DURGAUTSOB SAMITY! দেখতে দেখতে চারটে দিন কিভাবে কেটে গেল বুঝতেই পারলাম না। যে দিনটার জন্য এত অপেক্ষা, এত আনন্দ, এত প্রস্তুতি আজ সেই পূজো শেষের পথে। চারিদিকে বিসর্জনের সুর, ঢাকের শেষ আওয়াজ আর বুকের ভেতর একরাশ মন খারাপ। 🥺💔 বিসর্জন হয় প্রতিমার, মায়ের নয়; বিদায় হয় কয়েকটা দিনের ,ভালবাসার নয়!🫶 #durgapujo2026 #instagramreels #followers",
+      "latest_announcement": "বিদায় বেলায়❤️!! 📌 NEWTOWN SABOJONIN DURGAUTSOB SAMITY! দেখতে দেখতে চারটে দিন কিভাবে কেটে গেল বুঝতেই পারলাম না। যে দিনটার জন্য এত অপেক্ষা, এত আনন্দ, এত প্রস্তুতি আজ সেই পূজো শেষের পথে। চারিদিকে বিসর্জনের সুর, ঢাকের শেষ আওয়াজ আর বুকের ভেতর একরাশ মন খারাপ। 🥺💔 বিসর্জন হয় প্রতিমার, মায়ের নয়; বিদায় হয় কয়েকটা দিনের ,ভালবাসার নয়!🫶 #durgapujo2026 #instagramreels #followers",
+      "latest_post_date": "2026-10-23T16:42:20+00:00",
+      "latest_post_url": "https://facebook.com/reel/1863596128153776",
       "images": [],
-      "pending_images": [],
-      "scrape_status": "error",
-      "last_scraped_at": "2026-10-11T11:10:03Z",
-      "last_error": "You've run out of API credits. Please purchase more credits to continue using the API.",
+      "pending_images": [
+        {
+          "url": "https://scontent.fagc3-1.fna.fbcdn.net/v/t39.30808-1/801756136_2728929880842235_1128093030224924053_n.jpg?stp=cp0_dst-jpg_s50x50_tt6&_nc_cat=1&ccb=1-7&_nc_sid=1d2534&_nc_ohc=C09ewDVMoZ4Q7kNvwEvwmLH&_nc_oc=AdpKwebfsBqSnDyWVuEuRrcTeUsYE1L6ycuPgWODUHan_l41fZrCLuOldzfEmmZBmAo&_nc_zt=24&_nc_ht=scontent.fagc3-1.fna&_nc_gid=5fSKB8qRL3sE6_VoIOczOQ&_nc_ss=79180&oh=00_AQMVQJVXLENc-hydbloQ9ym_8PLKk0XZeC1XyJSQONKFBg&oe=6AE1518C",
+          "status": "pending",
+          "post_datetime": "2026-10-23T16:42:20+00:00",
+          "post_url": "https://facebook.com/reel/1863596128153776",
+          "reason": "Image too small",
+          "last_checked_at": "2026-10-23T16:47:44Z"
+        }
+      ],
+      "scrape_status": "stale",
+      "last_scraped_at": "2026-10-23T17:09:18Z",
+      "last_error": "We couldn't add free credits to this account because it looks like another account was already created from this browser. If that's not right, contact support and we'll fix it. Reach support at support@scrapebadger.com or the chat on your dashboard, or purchase credits to use the API now.",
       "freshness_window_days": 1
     }
   ]

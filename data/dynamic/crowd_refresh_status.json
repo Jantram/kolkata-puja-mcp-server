@@ -1,6 +1,6 @@
 {
   "dataset_name": "Kolkata Road-Traffic-Derived Area Busyness",
-  "last_collected_at": "2026-10-11T23:42:11+05:30",
+  "last_collected_at": "2026-10-23T05:52:18+05:30",
   "source": "TomTom Traffic Flow Segment Data",
   "method": "Average congestion across sampled nearby road segments",
   "note": "This is a road-traffic-derived busyness estimate, not a direct pedestrian crowd or Metro passenger measurement.",

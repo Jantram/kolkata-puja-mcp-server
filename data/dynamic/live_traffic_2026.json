@@ -1,53 +1,186 @@
 {
   "dataset_name": "Kolkata Live Traffic Advisories",
   "provenance": "Official Kolkata Police Facebook Updates (#kolkatatrafficupdate)",
-  "last_collected_at": "2026-10-11T18:03:36.837939+00:00",
-  "historical_events_count": 6,
-  "latest_state_per_location": {
-    "RR Avenue": {
-      "traffic_status": "normal",
-      "cause": "unknown",
-      "directions": {},
-      "raw_clause": "Traffic update:- RR Avenue has been released for vehicular traffic. #Kolkatatrafficupdate",
-      "original_message": "Traffic update:- RR Avenue has been released for vehicular traffic. #Kolkatatrafficupdate",
-      "posted_at": "2026-10-11T12:44:14.567489+00:00",
-      "timestamp_precision": "relative",
-      "post_url": "https://www.facebook.com/KolkataTrafficPolice/posts/pfbid02CxMPVX2giWm1frTPrTiUxZUT9WUEsRmbTwhiKCuDyUQdDDeafBrcvAucsDRUEBpTl"
-    },
-    "flank of RR Avenue": {
-      "traffic_status": "closed",
-      "cause": "programme",
-      "directions": {
-        "flank": "middle flank"
-      },
-      "raw_clause": "Traffic update:- Due to a programme, southern and middle flank of RR Avenue has been closed for vehicular traffic. #Kolkatatrafficupdate",
-      "original_message": "Traffic update:- Due to a programme, southern and middle flank of RR Avenue has been closed for vehicular traffic. #Kolkatatrafficupdate",
-      "posted_at": "2026-10-11T10:56:15.811650+00:00",
-      "timestamp_precision": "relative",
-      "post_url": "https://www.facebook.com/KolkataTrafficPolice/posts/pfbid0EQfR3xwm1c7S92KFJmjjo1cmwLtkFLevmgFapn9yiaibUDV5oKoLCCJfmScrf53Jl"
-    },
-    "Dorina Crossing": {
-      "traffic_status": "unknown",
-      "cause": "procession",
-      "directions": {},
-      "raw_clause": "Traffic update:- Due to a procession, traffic is obstructed at Dorina crossing. necessary diversions are on. #Kolkatatrafficupdate",
-      "original_message": "Traffic update:- Due to a procession, traffic is obstructed at Dorina crossing. necessary diversions are on. #Kolkatatrafficupdate",
-      "posted_at": "2026-10-11T11:40:35.858734+00:00",
-      "timestamp_precision": "relative",
-      "post_url": "https://www.facebook.com/KolkataTrafficPolice/posts/pfbid02piFaxBSrTL7qGZxfrcgJNaFjmJSCD7SPMdrUWtQYy79zTvt41BNA3aXJzqWU8CNAl"
-    },
-    "Dorina crossing": {
-      "traffic_status": "unknown",
-      "cause": "procession",
-      "directions": {},
-      "raw_clause": "Traffic update:- Due to a procession, traffic is obstructed at Dorina crossing. necessary diversions are on. #Kolkatatrafficupdate",
-      "original_message": "Traffic update:- Due to a procession, traffic is obstructed at Dorina crossing. necessary diversions are on. #Kolkatatrafficupdate",
-      "posted_at": "2026-10-11T11:40:35.858734+00:00",
-      "timestamp_precision": "relative",
-      "post_url": "https://www.facebook.com/KolkataTrafficPolice/posts/pfbid02piFaxBSrTL7qGZxfrcgJNaFjmJSCD7SPMdrUWtQYy79zTvt41BNA3aXJzqWU8CNAl"
-    }
-  },
+  "last_collected_at": "2026-10-22T23:50:42.014656+00:00",
+  "historical_events_count": 13,
+  "latest_state_per_location": {},
   "historical_records": [
+    {
+      "id": "KP-LIVE-FB-pfbid02TTpe6NDbZGw3VphzHDWVQPm6FpV5TKRFedCSVa3eFG4cFwN1s92rYCmWuZThfkJBl",
+      "post_id": "pfbid02TTpe6NDbZGw3VphzHDWVQPm6FpV5TKRFedCSVa3eFG4cFwN1s92rYCmWuZThfkJBl",
+      "locations": [
+        "7 Point Crossing",
+        "Maa Flyover"
+      ],
+      "clause_states": [
+        {
+          "locations": [
+            "7 Point Crossing",
+            "Maa Flyover"
+          ],
+          "traffic_status": "slow",
+          "cause": "breakdown",
+          "directions": {},
+          "raw_clause": "Traffic update:- Breakdown of a vehicle on Maa Flyover near Boat Club has slowed down the traffic towards Park Circus 7 Point crossing. #Kolkatatrafficupdate"
+        }
+      ],
+      "message": "Traffic update:- Breakdown of a vehicle on Maa Flyover near Boat Club has slowed down the traffic towards Park Circus 7 Point crossing. #Kolkatatrafficupdate",
+      "post_url": "https://www.facebook.com/KolkataTrafficPolice/posts/pfbid02TTpe6NDbZGw3VphzHDWVQPm6FpV5TKRFedCSVa3eFG4cFwN1s92rYCmWuZThfkJBl",
+      "source_page": "KolkataTrafficPolice",
+      "posted_at": "2026-10-16T18:05:22.672206+00:00",
+      "timestamp_precision": "relative",
+      "collected_at": "2026-10-22T18:05:22.672206+00:00"
+    },
+    {
+      "id": "KP-LIVE-FB-pfbid02HLvbj45FJXngo4SZ4rHFYPWPvWkz3g6XxMxNWs4ReeiwBxUXF7P9ZGFkHuskEa5Hl",
+      "post_id": "pfbid02HLvbj45FJXngo4SZ4rHFYPWPvWkz3g6XxMxNWs4ReeiwBxUXF7P9ZGFkHuskEa5Hl",
+      "locations": [
+        "Maa Flyover"
+      ],
+      "clause_states": [
+        {
+          "locations": [
+            "Maa Flyover"
+          ],
+          "traffic_status": "unknown",
+          "cause": "breakdown",
+          "directions": {},
+          "raw_clause": "Traffic update:- Broken down vehicle has been removed from Maa Flyover near Boat Club. #Kolkatatrafficupdate"
+        }
+      ],
+      "message": "Traffic update:- Broken down vehicle has been removed from Maa Flyover near Boat Club. #Kolkatatrafficupdate",
+      "post_url": "https://www.facebook.com/KolkataTrafficPolice/posts/pfbid02HLvbj45FJXngo4SZ4rHFYPWPvWkz3g6XxMxNWs4ReeiwBxUXF7P9ZGFkHuskEa5Hl",
+      "source_page": "KolkataTrafficPolice",
+      "posted_at": "2026-10-15T23:09:10.986540+00:00",
+      "timestamp_precision": "relative",
+      "collected_at": "2026-10-18T23:09:10.986540+00:00"
+    },
+    {
+      "id": "KP-LIVE-FB-pfbid0PnXwCqZWXRiBSXzviTVWTNLf8ouuHTUAjK3hhNpAqRkWu9Wx3ed6P6Fadim3Q3Eel",
+      "post_id": "pfbid0PnXwCqZWXRiBSXzviTVWTNLf8ouuHTUAjK3hhNpAqRkWu9Wx3ed6P6Fadim3Q3Eel",
+      "locations": [
+        "7 Point Crossing",
+        "Maa Flyover"
+      ],
+      "clause_states": [
+        {
+          "locations": [
+            "7 Point Crossing",
+            "Maa Flyover"
+          ],
+          "traffic_status": "slow",
+          "cause": "breakdown",
+          "directions": {},
+          "raw_clause": "Traffic update:- Breakdown of a vehicle on Maa Flyover near Boat Club has slowed down the traffic towards Park Circus 7 Point crossing. #Kolkatatrafficupdate"
+        }
+      ],
+      "message": "Traffic update:- Breakdown of a vehicle on Maa Flyover near Boat Club has slowed down the traffic towards Park Circus 7 Point crossing. #Kolkatatrafficupdate",
+      "post_url": "https://www.facebook.com/KolkataTrafficPolice/posts/pfbid0PnXwCqZWXRiBSXzviTVWTNLf8ouuHTUAjK3hhNpAqRkWu9Wx3ed6P6Fadim3Q3Eel",
+      "source_page": "KolkataTrafficPolice",
+      "posted_at": "2026-10-15T23:09:10.986540+00:00",
+      "timestamp_precision": "relative",
+      "collected_at": "2026-10-19T21:54:09.873916+00:00"
+    },
+    {
+      "id": "KP-LIVE-FB-pfbid0Q6LTULryXZv4d41zxXLQZatc9TSAau7PnQrpbKmcZErgmNWXLrcPYjWzMUMCFnEVl",
+      "post_id": "pfbid0Q6LTULryXZv4d41zxXLQZatc9TSAau7PnQrpbKmcZErgmNWXLrcPYjWzMUMCFnEVl",
+      "locations": [
+        "7 Point Crossing",
+        "Maa Flyover"
+      ],
+      "clause_states": [
+        {
+          "locations": [
+            "7 Point Crossing",
+            "Maa Flyover"
+          ],
+          "traffic_status": "slow",
+          "cause": "breakdown",
+          "directions": {},
+          "raw_clause": "Traffic update:- Breakdown of a vehicle on Maa Flyover near Boat Club has slowed down the traffic towards Park Circus 7 Point crossing. #Kolkatatrafficupdate"
+        }
+      ],
+      "message": "Traffic update:- Breakdown of a vehicle on Maa Flyover near Boat Club has slowed down the traffic towards Park Circus 7 Point crossing. #Kolkatatrafficupdate",
+      "post_url": "https://www.facebook.com/KolkataTrafficPolice/posts/pfbid0Q6LTULryXZv4d41zxXLQZatc9TSAau7PnQrpbKmcZErgmNWXLrcPYjWzMUMCFnEVl",
+      "source_page": "KolkataTrafficPolice",
+      "posted_at": "2026-10-15T22:53:47.406072+00:00",
+      "timestamp_precision": "relative",
+      "collected_at": "2026-10-20T22:53:47.406072+00:00"
+    },
+    {
+      "id": "KP-LIVE-FB-pfbid02TdyePWVLNn5CtQtS1gfGkkL7nAsxPVqps1hw6v2FTBdgMxw3t1hiVxZXU2DoGCjYl",
+      "post_id": "pfbid02TdyePWVLNn5CtQtS1gfGkkL7nAsxPVqps1hw6v2FTBdgMxw3t1hiVxZXU2DoGCjYl",
+      "locations": [
+        "7 Point Crossing",
+        "Maa Flyover"
+      ],
+      "clause_states": [
+        {
+          "locations": [
+            "7 Point Crossing",
+            "Maa Flyover"
+          ],
+          "traffic_status": "slow",
+          "cause": "breakdown",
+          "directions": {},
+          "raw_clause": "Traffic update:- Breakdown of a vehicle on Maa Flyover near Boat Club has slowed down the traffic towards Park Circus 7 Point crossing. #Kolkatatrafficupdate"
+        }
+      ],
+      "message": "Traffic update:- Breakdown of a vehicle on Maa Flyover near Boat Club has slowed down the traffic towards Park Circus 7 Point crossing. #Kolkatatrafficupdate",
+      "post_url": "https://www.facebook.com/KolkataTrafficPolice/posts/pfbid02TdyePWVLNn5CtQtS1gfGkkL7nAsxPVqps1hw6v2FTBdgMxw3t1hiVxZXU2DoGCjYl",
+      "source_page": "KolkataTrafficPolice",
+      "posted_at": "2026-10-15T22:53:27.919994+00:00",
+      "timestamp_precision": "relative",
+      "collected_at": "2026-10-20T19:06:29.538484+00:00"
+    },
+    {
+      "id": "KP-LIVE-FB-pfbid0DoHQotStTHYhrQ11FdrXD2phrANGEN4PQADTKaAPx8p2t3km8iWXUqWfjWpaqxNrl",
+      "post_id": "pfbid0DoHQotStTHYhrQ11FdrXD2phrANGEN4PQADTKaAPx8p2t3km8iWXUqWfjWpaqxNrl",
+      "locations": [
+        "Maa Flyover"
+      ],
+      "clause_states": [
+        {
+          "locations": [
+            "Maa Flyover"
+          ],
+          "traffic_status": "unknown",
+          "cause": "breakdown",
+          "directions": {},
+          "raw_clause": "Traffic update:- Broken down vehicle has been removed from Maa Flyover near Boat Club. #Kolkatatrafficupdate"
+        }
+      ],
+      "message": "Traffic update:- Broken down vehicle has been removed from Maa Flyover near Boat Club. #Kolkatatrafficupdate",
+      "post_url": "https://www.facebook.com/KolkataTrafficPolice/posts/pfbid0DoHQotStTHYhrQ11FdrXD2phrANGEN4PQADTKaAPx8p2t3km8iWXUqWfjWpaqxNrl",
+      "source_page": "KolkataTrafficPolice",
+      "posted_at": "2026-10-15T21:54:09.873916+00:00",
+      "timestamp_precision": "relative",
+      "collected_at": "2026-10-19T22:53:27.919994+00:00"
+    },
+    {
+      "id": "KP-LIVE-FB-pfbid02Hej7zZNiJhGmVwiYNwueX5J1ggQ2wvBC4G6sfKv4kSFiB3ZAKdMY9dyVPVVbxvW1l",
+      "post_id": "pfbid02Hej7zZNiJhGmVwiYNwueX5J1ggQ2wvBC4G6sfKv4kSFiB3ZAKdMY9dyVPVVbxvW1l",
+      "locations": [
+        "Maa Flyover"
+      ],
+      "clause_states": [
+        {
+          "locations": [
+            "Maa Flyover"
+          ],
+          "traffic_status": "unknown",
+          "cause": "breakdown",
+          "directions": {},
+          "raw_clause": "Traffic update:- Broken down vehicle has been removed from Maa Flyover near Boat Club. #Kolkatatrafficupdate"
+        }
+      ],
+      "message": "Traffic update:- Broken down vehicle has been removed from Maa Flyover near Boat Club. #Kolkatatrafficupdate",
+      "post_url": "https://www.facebook.com/KolkataTrafficPolice/posts/pfbid02Hej7zZNiJhGmVwiYNwueX5J1ggQ2wvBC4G6sfKv4kSFiB3ZAKdMY9dyVPVVbxvW1l",
+      "source_page": "KolkataTrafficPolice",
+      "posted_at": "2026-10-15T19:06:29.538484+00:00",
+      "timestamp_precision": "relative",
+      "collected_at": "2026-10-20T22:53:47.406072+00:00"
+    },
     {
       "id": "KP-LIVE-FB-pfbid02CxMPVX2giWm1frTPrTiUxZUT9WUEsRmbTwhiKCuDyUQdDDeafBrcvAucsDRUEBpTl",
       "post_id": "pfbid02CxMPVX2giWm1frTPrTiUxZUT9WUEsRmbTwhiKCuDyUQdDDeafBrcvAucsDRUEBpTl",
